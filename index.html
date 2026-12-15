@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every Cent Counts • DevFest Nepal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#182724;font:17px/1.45 system-ui}main{max-width:1120px;margin:auto;padding:4vh 4vw}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,small,summary{font:600 13px/1.6 monospace;letter-spacing:.06em}h1{font-size:clamp(36px,5vw,68px);line-height:1.03;letter-spacing:-.06em;margin:34px 0 12px}h2,p{margin:0 0 16px}h2{font-size:22px;letter-spacing:-.03em}select,button{font:inherit;border:1px solid #b8bdb5;border-radius:8px;background:white;padding:10px;max-width:100%;cursor:pointer}button{background:#d6f975;font-weight:700;border:0;color:#162f26;padding:14px 24px;width:100%}button:disabled{opacity:.55}section,aside{border-radius:16px;padding:24px;background:white;min-width:0}aside{background:#143d35;color:white}article{display:grid;grid-template-columns:2fr 3fr;gap:16px;margin:20px 0}label{display:block;margin:15px 0}input{accent-color:#d6f975;width:18px;height:18px;vertical-align:middle;margin-right:10px}aside small{display:block;color:#bcdbd0;margin:3px 0 0 34px;font-weight:400;letter-spacing:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.65 monospace}summary{cursor:pointer}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font-size:15px}td,th{padding:10px 12px 10px 0;border-bottom:1px solid #eee}th{color:#54615f}strong{color:#a43c26}.ok{color:#097452}#stats{background:#f4f6ee;padding:12px;border-radius:8px;margin-bottom:14px}#stats:empty{display:none}@media(max-width:760px){article{grid-template-columns:1fr}main{padding:18px}section,aside{padding:18px}}
+</style>
+<main>
+<header>NIURAL &nbsp; / &nbsp; DEVFEST NEPAL 2026 <span>GEMMA 4 E2B &nbsp; · &nbsp; Q4_K_M</span></header>
+<h1>Every cent counts.</h1>
+<p>Get the right session onto a simulated agenda. How few tokens can you spend?</p>
+<div class="row"><select id="task" aria-label="Task"></select>
+<select id="fault" aria-label="Save behavior"><option value="once">First save lost</option><option value="none">Saves work</option><option value="always">All saves lost</option></select>
+<select id="mode" aria-label="Inference"><option value="live">Live · local Ollama</option><option value="replay">Replay · recorded calls</option></select></div>
+<article><aside>
+<h2>Build the harness</h2>
+<label><input id="verify" type="checkbox">Verify the save<small>Read the agenda. Retry once if missing.</small></label>
+<label><input id="compact" type="checkbox">Trim context<small>Keep ID, time, format and title.</small></label>
+<label><input id="reuse" type="checkbox">Reuse the decision<small>Retry the tool with the same ID.</small></label>
+<label><input id="restrict" type="checkbox">Limit valid actions<small>Allow only labs in the requested time window.</small></label>
+<button id="run">Run agent →</button></aside>
+<section aria-live="polite"><div class="row"><h2>Execution trace</h2><strong id="result"></strong></div>
+<div id="stats"></div><pre id="trace">Run with all switches off first.
+Does “accepted” mean “saved”?</pre>
+<details hidden id="details"><summary>INSPECT MODEL INPUT &amp; USAGE</summary><pre id="prompt"></pre></details></section></article>
+<section style="overflow:auto"><h2>Run history</h2>
+<table><thead><tr><th>Task / fault</th><th>Mode</th><th>Harness</th><th>Goal</th><th>Tokens</th><th>Model calls</th><th>Tools</th><th>Model time</th></tr></thead><tbody id="history"></tbody></table>
+<p style="font-size:14px;margin-top:16px">Tokens include input and output. Replay shows recorded usage and time. Local runs incur no API fee. Compare successful runs under the same conditions.</p></section>
+</main><script>
+const el=id=>document.getElementById(id), tasks=/*TASKS*/;
+tasks.forEach((t,i)=>el('task').add(new Option((i+1)+'. '+t,i)));
+el('run').onclick=async()=>{
+ const a={case:Number(el('task').value),fault:el('fault').value,mode:el('mode').value};
+ const flags=['verify','compact','reuse','restrict'].filter(k=>a[k]=el(k).checked);
+ const busy=b=>document.querySelectorAll('input,select,button').forEach(x=>x.disabled=b);
+ busy(true);el('result').textContent='';el('details').hidden=true;el('stats').textContent='';
+ el('trace').textContent=a.mode==='live'?'Waiting for local Gemma… The first run loads the model.':'Reading recorded responses…';
+ try{
+ const response=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(a)});
+ if(!response.ok)throw Error(await response.text());
+ const r=await response.json();
+ el('result').textContent=r.success?'Goal met':'Goal missed';el('result').className=r.success?'ok':'';
+ el('trace').textContent=r.trace.join('\n')+'\n\nFinal agenda: '+(r.agenda.join(', ')||'empty')+'   /   Expected: '+r.expected;
+ el('stats').textContent=r.tokens+' tokens   ·   '+r.calls.length+' model call(s)   ·   '+r.seconds+' s ('+a.mode+')';
+ el('details').hidden=false;el('prompt').textContent=r.calls.map(c=>c.inputs+' in + '+c.outputs+' out').join('\n')+'\n\n'+r.prompt;
+ const row=el('history').insertRow(0);
+ for(const v of [a.case+1+' / '+a.fault,a.mode,flags.join(' + ')||'baseline',r.success?'Pass':'Fail',r.tokens,r.calls.length,r.tools,r.seconds+' s'])row.insertCell().textContent=v;
+ }catch(e){el('trace').textContent=e.message+'\nCheck Ollama and the model tag, or select Replay.'}
+ finally{busy(false)}
+};
+</script></html>
