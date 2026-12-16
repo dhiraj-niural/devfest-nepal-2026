@@ -6,6 +6,10 @@ Can a small local model save the right session when the first write disappears? 
 
 **Helping participants?** Start with the [floor guide](ENGINEERS.md) for setup checks, expected IDs and troubleshooting. See the [live comparison](RESULTS.md) for measured tokens, timing and missed goals.
 
+**Reviewing with a coding agent?** Start with [AGENTS.md](AGENTS.md) for the test sequence, file map and expected failures.
+
+**Trying the lab on a smaller laptop?** You can do the entire coding exercise in Replay without downloading a model. From the extracted folder, run `python3 lab.py` (Windows: `py -3 lab.py`), open [the lab](http://127.0.0.1:8787) and select **Replay**.
+
 ## Before the workshop
 
 Bring a laptop, charger, browser and [Python 3.9+](https://www.python.org/downloads/). Select **Code → Download ZIP** on GitHub and extract the files. Open a terminal in the extracted folder. No pip packages, API key or account required.
@@ -17,7 +21,7 @@ ollama pull gemma4:e2b-it-q4_K_M
 python3 lab.py
 ```
 
-On Windows use `py -3 lab.py`. Open [the lab](http://127.0.0.1:8787) and run task 1. If Ollama isn't running, open the app or run `ollama serve` in another terminal. The first run loads the model. A 4.6 GB download is not a RAM estimate. Try it in advance, especially on 8 GB machines.
+On Windows use `py -3 lab.py`. Open [the lab](http://127.0.0.1:8787) and run task 1. If Ollama isn't running, open the app or run `ollama serve` in another terminal. The first run loads the model. The model download is 4.6 GB. We’re targeting laptops with 8 GB of RAM, but we haven’t verified that configuration yet. Test a live task before the workshop.
 
 **Replay track** — Skip Ollama. Run the same Python command and select Replay. The harness runs locally against recorded Gemma responses for the exact request. Time and token counts are from the recording. No Internet required once the files and Python are available. Changed prompts require live mode.
 

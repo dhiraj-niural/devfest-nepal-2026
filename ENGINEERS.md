@@ -1,6 +1,12 @@
 # Floor guide · DevFest Nepal
 
-Dhiraj leads the demo. Walk the room in pairs of participants. Ask each pair to show you the final agenda and explain the token count. If setup stalls, get them onto Replay first. They can complete the coding exercise without a model.
+Dhiraj leads the demo. Walk around the room and help participants work in pairs. Ask each pair to show you the final agenda and explain the token count. If setup stalls, get them onto Replay first. They can complete the coding exercise without a model.
+
+## Review from a fresh download
+
+Start with the [public ZIP](https://github.com/dhiraj-niural/devfest-nepal-2026/archive/refs/heads/main.zip) and follow the README as a participant would. If possible, try a laptop with **8 GB RAM**. That is a test target, not a verified minimum. Allow about 6 GB free disk for Ollama and the 4.6 GB Gemma 4 E2B download. The larger model is optional.
+
+Share the laptop OS and RAM, whether Live and Replay worked, and the first confusing or broken step. Include the command, error and any workaround. If using a coding agent, point it to [AGENTS.md](AGENTS.md).
 
 ## Before doors open
 
