@@ -7,6 +7,7 @@ def save_verified(session_id, save, read_agenda):
 
 
 def check(implementation):
+    passed = True
     for loss, goal, expected_calls in [("none", True, 1), ("once", True, 2), ("always", False, 2)]:
         agenda = {"B2"}  # A nonempty agenda alone does not prove F6 was saved.
         calls, reads = [], []
@@ -27,9 +28,11 @@ def check(implementation):
         ok = (result is goal and calls == ["F6"] * expected_calls
               and reads == list(range(1, expected_calls + 1))
               and ("F6" in agenda) == goal)
+        passed &= ok
         print(f"  loss = {loss:7}    saves = {len(calls)}    reads = {len(reads)}    "
               f"returned {str(result):5}    {'PASS' if ok else 'FAIL'}")
+    return passed
 
 
 if __name__ == "__main__":
-    check(save_verified)
+    raise SystemExit(0 if check(save_verified) else 1)

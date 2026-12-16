@@ -50,7 +50,10 @@ if __name__ == "__main__":
     p.add_argument("--replay", action="store_true")
     a = p.parse_args()
     mode = "replay" if a.replay else "live"
-    if a.stage == "compare":
-        compare(a.repeat, mode, a.fault)
-    else:
-        experiment(a.task, a.stage, mode, a.fault)
+    try:
+        if a.stage == "compare":
+            compare(a.repeat, mode, a.fault)
+        else:
+            experiment(a.task, a.stage, mode, a.fault)
+    except (RuntimeError, ValueError) as exc:
+        raise SystemExit(str(exc))

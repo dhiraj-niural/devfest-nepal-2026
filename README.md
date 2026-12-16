@@ -4,6 +4,8 @@ Niural · DevFest Nepal 2026 · Friday, December 18 · Islington College, Kathma
 
 Can a small local model save the right session when the first write disappears? You'll run a real model against a fictional conference schedule, inspect its decisions and improve the code around it. Every run starts with an empty in-memory agenda.
 
+**Helping participants?** Start with the [floor guide](ENGINEERS.md) for setup checks, expected IDs and troubleshooting. See the [live comparison](RESULTS.md) for measured tokens, timing and missed goals.
+
 ## Before the workshop
 
 Bring a laptop, charger, browser and [Python 3.9+](https://www.python.org/downloads/). Select **Code → Download ZIP** on GitHub and extract the files. Open a terminal in the extracted folder. No pip packages, API key or account required.

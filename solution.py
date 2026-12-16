@@ -10,4 +10,4 @@ def save_verified(session_id, save, read_agenda):
 
 
 if __name__ == "__main__":
-    check(save_verified)
+    raise SystemExit(0 if check(save_verified) else 1)

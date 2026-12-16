@@ -6,6 +6,7 @@ import sys
 import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
@@ -52,8 +53,8 @@ def eligible(task):
             and ("afternoon" not in task or hour >= "12:00")]
 
 
-def choose(prompt, mode, allowed):
-    body = dict(model=MODEL, stream=False, think=False,
+def choose(prompt, mode, allowed, model=MODEL):
+    body = dict(model=model, stream=False, think=False,
                 messages=[dict(role="user", content=prompt)],
                 options=dict(temperature=0, seed=42, num_ctx=2048, num_predict=32),
                 format=dict(type="object", properties={"save": dict(
@@ -61,23 +62,31 @@ def choose(prompt, mode, allowed):
     data = json.dumps(body, sort_keys=True).encode()
     key = hashlib.sha256(data).hexdigest()
     if mode == "replay":
-        records = json.loads(RECORDS.read_text())
+        records = json.loads(RECORDS.read_text(encoding="utf-8"))
         if key not in records:
             raise ValueError("No recording for this input. Use live mode.")
         return records[key]
     start = time.monotonic()
-    with urlopen(Request(API, data, {"Content-Type": "application/json"}), timeout=180) as r:
-        result = json.load(r)
+    try:
+        with urlopen(Request(API, data, {"Content-Type": "application/json"}), timeout=180) as r:
+            result = json.load(r)
+    except HTTPError as exc:
+        detail = exc.read(512).decode("utf-8", errors="replace")
+        raise RuntimeError(f"Ollama rejected {model} ({exc.code}): {detail}. "
+                           "Check ollama list or use Replay.") from None
+    except (URLError, TimeoutError) as exc:
+        raise RuntimeError(f"Cannot reach Ollama at {API} ({exc}). "
+                           "Check ollama serve and OLLAMA_PORT or use Replay.") from None
     item = dict(raw=result["message"]["content"], inputs=result["prompt_eval_count"],
                 outputs=result["eval_count"], seconds=round(time.monotonic()-start, 3))
     if mode == "record":
-        records = json.loads(RECORDS.read_text()) if RECORDS.exists() else {}
+        records = json.loads(RECORDS.read_text(encoding="utf-8")) if RECORDS.exists() else {}
         records[key] = item
         RECORDS.write_text(json.dumps(records, indent=2) + "\n")
     return item
 
 
-def run(case=0, compact=False, verify=False, reuse=False, mode="live", fault="once", restrict=False):
+def run(case=0, compact=False, verify=False, reuse=False, mode="live", fault="once", restrict=False, *, model=MODEL):
     task, expected = CASES[case]
     allowed = eligible(task) if restrict else [s[0] for s in SESSIONS]
     prompt = task + "\nChoose one session ID to save. Return JSON with key save.\n" + observe(compact)
@@ -88,7 +97,7 @@ def run(case=0, compact=False, verify=False, reuse=False, mode="live", fault="on
     for attempt in range(2):
         # Reuse only within this run, while the task and schedule are unchanged.
         if not reuse or selected is None:
-            reply = choose(prompt, mode, allowed)
+            reply = choose(prompt, mode, allowed, model)
             calls.append(reply)
             selected = json.loads(reply["raw"])["save"]
             if selected not in allowed:
@@ -124,7 +133,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path != "/":
             return self.send_error(404)
-        html = (ROOT / "index.html").read_text().replace("/*TASKS*/", json.dumps([c[0] for c in CASES]))
+        html = (ROOT / "index.html").read_text(encoding="utf-8").replace("/*TASKS*/", json.dumps([c[0] for c in CASES]))
         self.send_data(html.encode(), "text/html")
 
     def do_POST(self):
@@ -134,6 +143,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_error(403)
         try:
             args = json.loads(self.rfile.read(min(1024, int(self.headers["Content-Length"]))))
+            if set(args) - {"case", "compact", "verify", "reuse", "restrict", "mode", "fault"}:
+                raise ValueError("Unexpected lab option")
             if args["mode"] not in ("live", "replay"):
                 raise ValueError("Invalid mode")
             self.send_data(json.dumps(run(**args)).encode(), "application/json")
