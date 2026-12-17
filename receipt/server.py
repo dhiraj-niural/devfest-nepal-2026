@@ -91,6 +91,9 @@ class Handler(BaseHTTPRequestHandler):
                  "/app.js": ("app.js", "text/javascript"),
                  "/style.css": ("style.css", "text/css"),
                  "/niural.png": ("niural.png", "image/png"),
+                 "/niural-cover.jpg": ("niural-cover.jpg", "image/jpeg"),
+                 "/Inter-Regular.ttf": ("Inter-Regular.ttf", "font/ttf"),
+                 "/Inter-SemiBold.ttf": ("Inter-SemiBold.ttf", "font/ttf"),
                  "/cafe.png": ("cafe.png", "image/png")}
         if self.path not in files:
             return self.send_error(404)

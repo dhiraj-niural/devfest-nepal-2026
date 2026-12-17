@@ -28,13 +28,14 @@ function reset(next) {
   inspect.open = false;
   command.readOnly = replay;
   if (replay) command.value = command.placeholder;
-  byId("source").textContent = replay ? "Gemma 4 E2B · Recorded" : "Gemma 4 E2B · Local vision";
-  byId("speedLabel").textContent = replay ? "PAST REQUEST" : "MODEL REQUEST";
-  byId("tokenLabel").textContent = replay ? "PAST TOKENS" : "TOKENS";
-  byId("tokens").textContent = byId("speed").textContent = "—";
+  byId("source").textContent = replay ? "Gemma 4 E2B · Recorded" : "Gemma 4 E2B · Local vision · $0 external API fee";
+  byId("speedLabel").textContent = replay ? "Past request" : "Model request";
+  byId("tokenLabel").textContent = replay ? "Past tokens" : "Tokens";
+  byId("callLabel").textContent = replay ? "Recorded calls" : "Model calls";
+  byId("calls").textContent = byId("tokens").textContent = byId("speed").textContent = "—";
   byId("start").textContent = replay ? "Replay ↑" : "Run ↑";
   stage("Empty", replay ? "Replay · No live inference" : "Ready to read the receipt",
-        "One image · Four fields · Local draft");
+        "Watch the total as the form fills in.");
 }
 
 // The pointer illustrates DOM writes. Coordinates on this fixed receipt are in style.css.
@@ -99,15 +100,17 @@ async function readBack(expected, trace) {
 async function fillExpense(args, trace, drop) {
   const expected = {...args, total: args.total.toFixed(2)};
   for (const [index, key] of fields.entries()) {
-    stage("Filling", "Filling " + key + " · " + (index + 1) + " of 4", "Gemma called fill_expense once.");
+    stage("Filling", "Filling " + key + " · " + (index + 1) + " of 4",
+          mode === "live" ? "One tool call to fill_expense" : "Replaying one call to fill_expense");
     const result = await write(key, expected[key], drop && key === "total");
     trace.push({key, value: expected[key], result});
   }
   stage("Checking", "Checking all four fields", "Comparing draft values with the tool call.");
   const missing = await readBack(expected, trace);
   if (missing.length) {
-    stage("Check failed", "Accepted, but the total is blank", "The first write lost the total. Retrying that field…", "warn");
-    await pause(1180);
+    stage("Total missing", "The tool reported success.",
+          "The total is still blank. Should we ask Gemma again?", "warn");
+    await pause(2400);
     stage("Repairing", "Restoring the total", "Reusing the same value · No new model call");
     for (const key of missing) {
       trace.push({retry: key, result: await write(key, expected[key])});
@@ -142,6 +145,8 @@ async function start(event) {
     if (!res.ok) throw Error();
     const result = await res.json();
     received = true;
+    // One completed model request per run. The browser retries fields locally.
+    byId("calls").textContent = "1";
     byId("speed").textContent = result.ms + " ms";
     byId("tokens").textContent = result.input + result.output;
     document.body.classList.remove("reading");
@@ -151,8 +156,7 @@ async function start(event) {
     const retries = await fillExpense(call.arguments, trace, byId("drop").checked);
     const elapsed = ((performance.now() - began) / 1000).toFixed(2);
     stage("4 / 4 match", (retries ? "Total restored" : "Ready for review") + " · " + elapsed + " s",
-          (live ? "1 model call" : "1 recorded call") +
-          (retries ? " · 1 field retry" : " · No retries") + " · 0 extra model calls", "good");
+          retries ? "One field retried. No extra model calls." : "All four fields match the tool call on the first try.", "good");
     document.querySelector("pre").textContent = JSON.stringify({command: command.value, result, trace}, null, 2);
     inspect.hidden = false;
   } catch (error) {

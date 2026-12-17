@@ -133,12 +133,19 @@ def run(case=0, compact=False, verify=False, reuse=False, mode="live", fault="on
 class Handler(BaseHTTPRequestHandler):
     def send_data(self, data, mime, status=200):
         self.send_response(status)
-        self.send_header("Content-Type", mime + "; charset=utf-8")
+        self.send_header("Content-Type", mime + ("; charset=utf-8" if mime.startswith("text/") else ""))
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
         self.wfile.write(data)
 
     def do_GET(self):
+        assets = {
+            "/receipt/Inter-Regular.ttf": "font/ttf",
+            "/receipt/Inter-SemiBold.ttf": "font/ttf",
+            "/receipt/niural.png": "image/png",
+        }
+        if self.path in assets:
+            return self.send_data((ROOT / self.path[1:]).read_bytes(), assets[self.path])
         if self.path == "/":
             html = (ROOT / "index.html").read_text(encoding="utf-8")
         elif self.path == "/progress":

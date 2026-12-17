@@ -4,88 +4,116 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Compare all three tasks · DevFest Nepal</title>
 <style>
+@font-face{font-family:Inter;src:url(/receipt/Inter-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/receipt/Inter-SemiBold.ttf);font-weight:600;font-display:swap}
+:root{--purple:#2d276e;--lavender:#ede8ff;--muted:#565570;--line:#dddbed}
 *{box-sizing:border-box}
-body{margin:0;background:#f5f4ee;color:#182724;font:16px/1.35 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-main{max-width:1390px;margin:auto;padding:12px 3vw}
-header,.row,#insight,h2{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header,.label,th{font:600 13px/1.4 ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
-a{color:#09644d}
+body{margin:0;background:#f8f8fd;color:#23233d;font:16px/1.4 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--purple);color:white}
+.bar,main{max-width:var(--width);margin:auto;padding:0 max(18px,3.6vw)}
+.bar,.row,h2{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{height:56px;font-size:15px;font-weight:600}
+.bar img{width:130px;margin-left:-10px}
+.bar span{border-left:1px solid #9387cd;padding-left:20px;margin-right:auto;color:#e7e0ff}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
 h1,h2,p{margin:0}
-h1{font-size:clamp(30px,3.4vw,50px);letter-spacing:-.055em;line-height:1.16}
-.row{margin:10px 0}
-.row p{margin-top:5px;color:#485955}
-button{font:inherit;color:inherit;background:white;border:1px solid #e4e5de;border-radius:13px;padding:10px 14px;text-align:left;cursor:pointer}
-button:disabled{cursor:default;color:#576460;background:#eeeee8}
-button:enabled:hover,button:focus-visible,summary:focus-visible{outline:3px solid #13966c;outline-offset:1px}
-#next{background:#d6f975;color:#153d32;border:0;font-weight:750;font-size:18px;padding:16px 22px;white-space:nowrap}
+h1,h2{color:var(--purple);letter-spacing:-.035em;line-height:1.16}
+h1{font-size:clamp(32px,3.65vw,44px);letter-spacing:-.045em}
+.row p{margin-top:5px;color:var(--muted)}
+button,select{font:inherit;border:1px solid #c0bdd9;border-radius:8px;cursor:pointer;background:white;color:inherit}
+button:disabled{cursor:default}
+button:enabled:hover{background:#ede8ff}
+button.primary{background:var(--purple);color:white;padding:13px 22px;white-space:nowrap;border:none;font-size:17px;font-weight:650}
+button.primary:enabled:hover{background:#43378c}
+:focus-visible{outline:3px solid #8965ea;outline-offset:3px}
+article{display:grid;gap:16px}
+section,aside{min-width:0;border:1px solid var(--line);background:white;border-radius:12px}
+h2{font-size:22px}
+table{width:100%;border-collapse:collapse;text-align:left}
+th{font-weight:600;color:var(--muted);font-size:14px}
+td{border-top:1px solid var(--line)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.52 ui-monospace,monospace}
+summary{cursor:pointer}
+@media(max-width:670px){
+ .bar span{display:none}
+ .bar{font-size:14px}
+ .bar img{width:110px}
+ .row,h2{flex-wrap:wrap}
+}
+:root{--width:1460px}
+.row{margin:14px 0 18px}
 #stages{display:grid;gap:10px;grid-template-columns:repeat(5,1fr)}
-#stages button{position:relative}
-#stages b{display:block;font-size:17px;letter-spacing:-.03em}
-#stages strong{display:block;font-size:28px;margin:4px 0;line-height:1.15;letter-spacing:-.04em}
-#stages span{font-size:14px;letter-spacing:-.02em}
-#stages button[aria-current]{background:#143d35;color:white}
-#stages button[aria-current] strong{color:#d6f975}
-#insight{background:#dfede3;margin:12px 0;border-radius:13px;padding:14px 18px;justify-content:flex-start;min-height:72px;gap:24px}
+#stages button{padding:9px 13px;text-align:left;border-color:#d3d0e8;color:var(--purple)}
+#stages button:disabled{color:#55536c;background:#f2f1fa}
+#stages b{display:block;font-size:16px;letter-spacing:-.03em}
+#stages strong{display:block;font-size:27px;margin:3px 0;line-height:1.1;letter-spacing:-.04em}
+#stages span{font-size:14px;letter-spacing:-.015em}
+#stages button[aria-current]{background:var(--purple);color:white}
+#stages button[aria-current] span{color:#e7e0ff}
+#insight{display:flex;align-items:center;gap:22px;background:var(--lavender);color:var(--purple);margin:12px 0;border-radius:10px;padding:12px 18px;min-height:72px}
 #insight b{flex:0 0 20%;font-size:20px;letter-spacing:-.03em;line-height:1.2}
 #insight p{font-size:17px}
-#error{color:#96311f}
-article{display:grid;grid-template-columns:1.55fr 1fr;gap:12px}
-section{background:white;padding:12px 18px;border-radius:14px;min-width:0}
-h2{font-size:21px;letter-spacing:-.035em;margin-bottom:8px}
-h2 span,footer{font-size:14px;font-weight:400;letter-spacing:0;color:#536660}
-table{border-collapse:collapse;width:100%;text-align:left}
-th{color:#5d6a66;padding:5px 0}
-td{border-top:1px solid #e8ebe6;padding:5px 0}
+#error{color:#962521}
+article{grid-template-columns:1.55fr 1fr}
+section{padding:13px 17px}
+h2{margin-bottom:9px}
+h2 span,footer{font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted)}
+th,td{padding:5px 0}
 #schedule{font-size:15px}
-#schedule td{padding-right:8px}
-#schedule td:first-child{font-weight:750;color:#09644d}
-#schedule td:nth-child(3){font-size:14px;text-transform:capitalize}
+#schedule td{padding-right:7px}
+#schedule td:first-child{font-weight:750;color:#46379b}
+#schedule td:nth-child(3){text-transform:capitalize}
 #schedule td:last-child{padding-right:0}
 #requests td{padding:17px 0}
-#requests th:not(:first-child),#requests td:not(:first-child){text-align:center;padding-left:10px}
+#requests th:not(:first-child),#requests td:not(:first-child){text-align:center;padding-left:12px}
 #requests td:not(:first-child){font-weight:650}
-#requests tr:last-child td{border-bottom:1px solid #e8ebe6}
 #requests td:first-child{font-weight:500}
-#requests summary{cursor:pointer;display:flex;gap:8px;align-items:center}
-#requests summary::before{content:'+';color:#09644d;font-weight:700}
-#requests details[open] summary::before{content:'−'}
-#requests pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff3ef;padding:10px;font:14px/1.5 ui-monospace,monospace}
-.wrong,.right{padding:3px 7px;border-radius:5px;display:inline-block}
-.wrong{color:#a33622;background:#ffebe4}
-.right{color:#076649;background:#e1f5e8}
-footer{margin:7px 0 0}
-@media(max-width:1110px){
+#requests summary{display:flex;gap:10px;align-items:center}
+#requests summary:before{content:'+';color:#563bb0;font-size:21px;font-weight:600}
+#requests details[open] summary:before{content:'−'}
+#requests pre{background:#f4f2fe;padding:10px;font-size:15px}
+.wrong,.right{padding:3px 8px;border-radius:5px;display:inline-block}
+.wrong{color:#962521;background:#ffe7e5}
+.right{color:#046548;background:#dcf7ee}
+footer{margin:10px 0}
+@media(max-width:1150px){
  article{grid-template-columns:1fr}
- #stages button{padding:10px}
+ #stages button{padding:9px}
  #stages span{font-size:13px}
 }
-@media(max-width:840px){
+@media(max-width:945px){
  #stages{grid-template-columns:repeat(3,1fr)}
- header,.row,#insight{flex-wrap:wrap}
+ .row,#insight{flex-wrap:wrap}
  #insight{gap:6px}
  #insight b{flex-basis:100%}
- #next{width:100%;text-align:center}
+ #next{width:100%}
 }
-@media(max-width:540px){
+@media(max-width:610px){
  #stages{grid-template-columns:repeat(2,1fr)}
  #stages b{font-size:15px}
  section{padding:12px}
- h2{flex-wrap:wrap;gap:3px}
+ h2{gap:4px}
  #requests thead{display:none}
- #requests tr{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #e8ebe6}
+ #requests tr{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
  #requests td:first-child{grid-column:1/-1}
- #requests tr td,#requests tr:last-child td{border:none}
+ #requests tr td{border:none}
  #requests td:not(:first-child){padding:0 0 12px}
- #requests td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;font-weight:500}
+ #requests td:not(:first-child):before{content:attr(data-label);display:block;font-size:12px;font-weight:500}
  #schedule{font-size:14px}
 }
+@media(min-width:1151px){
+ #schedule td{padding-top:3.5px;padding-bottom:3.5px}
+ .row{margin:11px 0 13px}
+ footer{font-size:13px;margin-top:7px}
+}
 </style>
+<header><div class="bar"><img src="/receipt/niural.png" alt="Niural AI"><span>DevFest Nepal 2026</span><a href="/">← Single-task lab</a></div></header>
 <main>
-<header>Niural &nbsp; / &nbsp; DevFest Nepal 2026 <a href="/">← Single-task lab</a></header>
 <div class="row">
   <div><h1>Can you save all three?</h1>
-  <p>Replay · Gemma 4 E2B · Each task loses its first save. Each stage keeps the earlier changes.</p></div>
-  <button id="next">Run baseline →</button>
+  <p>Gemma 4 E2B · Replay drops the first save on every task. Each stage keeps the earlier changes.</p></div>
+  <button id="next" class="primary">Run baseline →</button>
 </div>
 <nav id="stages" aria-label="Compare completed stages"></nav>
 <p id="error" role="alert"></p>
@@ -106,18 +134,18 @@ footer{margin:7px 0 0}
     </table>
   </section>
 </article>
-<footer>Replay uses recordings. Tokens include model input and output across all three requests, including misses. The grader keeps the answer key out of the prompt.</footer>
+<footer>Replay uses recorded model replies. Stage totals count input and output tokens for all three requests, including misses. Only the grader sees the answer key.</footer>
 </main>
 <script>
 const tasks = /*TASKS*/, sessions = /*SESSIONS*/, stages = Object.entries(/*STAGES*/);
 const labels = {baseline:'Baseline', verify:'Verify the save', trim:'Trim context', reuse:'Reuse the decision', limit:'Limit valid actions'};
 const notes = {
-  start: ['Predict the IDs', 'Match each request to the schedule. Then run the baseline. The agent will choose one session per request and stop when the tool says “accepted”.'],
-  baseline: ['Accepted, then lost', 'The tool says “accepted” even when the save disappears. The first two choices match the goals, but all three agendas are empty. What should the agent check?'],
-  verify: ['Saved the wrong ID', 'Python reads the agenda and retries once if the ID is missing. Two requests succeed. H8 is saved too, but it’s an afternoon talk. The request was for a morning workshop.'],
-  trim: ['Same choices, less text', 'Keep all eight sessions. Send just the ID, time, type and title instead of repeating the page layout and venue details. The model still gets called twice per request.'],
-  reuse: ['Retry only the save', 'The request and schedule haven’t changed. Python keeps the first choice and retries the save without asking Gemma again. That halves the calls, but H8 is still wrong.'],
-  limit: ['B2 or C3?', 'All three requests are for labs. Python restricts the last choice to morning labs B2 and C3. Gemma picks C3 for accessible forms. All three saves now match at the same token total.']
+  start: ['Predict the IDs', 'Match each request to the schedule. Run the baseline to see what happens when the agent stops at “accepted”.'],
+  baseline: ['Accepted, then lost', 'Two choices match the goals. All three agendas are empty. What could the agent check after the tool says “accepted”?'],
+  verify: ['Saved the wrong ID', 'Python checks the agenda and retries each missing save once. All three saves stick. H8 is an afternoon talk. Did the student ask for that?'],
+  trim: ['Same choices, less text', 'Keep the ID, time, type and title for all eight sessions. Removing the extra HTML cuts the token count. Gemma still makes two choices per task.'],
+  reuse: ['Retry only the save', 'The request and schedule are unchanged. Python reuses the first choice on retry. That halves model calls. Why is H8 still wrong?'],
+  limit: ['B2 or C3?', 'Python limits the last choice to morning labs. Gemma picks C3 for accessible forms. Compare the last two stages. Same token count, one more correct booking.']
 };
 const el = id => document.getElementById(id);
 const runs = [];
