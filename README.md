@@ -25,6 +25,8 @@ On Windows use `py -3 lab.py`. Open [the lab](http://127.0.0.1:8787) and run tas
 
 **Replay track** — Skip Ollama. Run the same Python command and select Replay. The harness runs locally against recorded Gemma responses for the exact request. Time and token counts are from the recording. No Internet required once the files and Python are available. Changed prompts require live mode.
 
+**Optional guided Replay** — Open [Compare all three tasks](http://127.0.0.1:8787/progress) with the lab running. Run each stage once to build a scoreboard. Compare the chosen ID, the saved ID and the expected ID for each request. Open any request to see the trace. Select a completed stage to review it. Each stage keeps all earlier changes and starts each task with a fresh agenda.
+
 ## Your 25-minute challenge
 
 Start with **First save lost**. The model chooses the session. Python simulates the save, including the failure, and grades the final agenda. No registration leaves your laptop.

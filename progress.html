@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare all three tasks · DevFest Nepal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ee;color:#182724;font:16px/1.35 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1390px;margin:auto;padding:12px 3vw}
+header,.row,#insight,h2{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,.label,th{font:600 13px/1.4 ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+a{color:#09644d}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,3.4vw,50px);letter-spacing:-.055em;line-height:1.16}
+.row{margin:10px 0}
+.row p{margin-top:5px;color:#485955}
+button{font:inherit;color:inherit;background:white;border:1px solid #e4e5de;border-radius:13px;padding:10px 14px;text-align:left;cursor:pointer}
+button:disabled{cursor:default;color:#576460;background:#eeeee8}
+button:enabled:hover,button:focus-visible,summary:focus-visible{outline:3px solid #13966c;outline-offset:1px}
+#next{background:#d6f975;color:#153d32;border:0;font-weight:750;font-size:18px;padding:16px 22px;white-space:nowrap}
+#stages{display:grid;gap:10px;grid-template-columns:repeat(5,1fr)}
+#stages button{position:relative}
+#stages b{display:block;font-size:17px;letter-spacing:-.03em}
+#stages strong{display:block;font-size:28px;margin:4px 0;line-height:1.15;letter-spacing:-.04em}
+#stages span{font-size:14px;letter-spacing:-.02em}
+#stages button[aria-current]{background:#143d35;color:white}
+#stages button[aria-current] strong{color:#d6f975}
+#insight{background:#dfede3;margin:12px 0;border-radius:13px;padding:14px 18px;justify-content:flex-start;min-height:72px;gap:24px}
+#insight b{flex:0 0 20%;font-size:20px;letter-spacing:-.03em;line-height:1.2}
+#insight p{font-size:17px}
+#error{color:#96311f}
+article{display:grid;grid-template-columns:1.55fr 1fr;gap:12px}
+section{background:white;padding:12px 18px;border-radius:14px;min-width:0}
+h2{font-size:21px;letter-spacing:-.035em;margin-bottom:8px}
+h2 span,footer{font-size:14px;font-weight:400;letter-spacing:0;color:#536660}
+table{border-collapse:collapse;width:100%;text-align:left}
+th{color:#5d6a66;padding:5px 0}
+td{border-top:1px solid #e8ebe6;padding:5px 0}
+#schedule{font-size:15px}
+#schedule td{padding-right:8px}
+#schedule td:first-child{font-weight:750;color:#09644d}
+#schedule td:nth-child(3){font-size:14px;text-transform:capitalize}
+#schedule td:last-child{padding-right:0}
+#requests td{padding:17px 0}
+#requests th:not(:first-child),#requests td:not(:first-child){text-align:center;padding-left:10px}
+#requests td:not(:first-child){font-weight:650}
+#requests tr:last-child td{border-bottom:1px solid #e8ebe6}
+#requests td:first-child{font-weight:500}
+#requests summary{cursor:pointer;display:flex;gap:8px;align-items:center}
+#requests summary::before{content:'+';color:#09644d;font-weight:700}
+#requests details[open] summary::before{content:'−'}
+#requests pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff3ef;padding:10px;font:14px/1.5 ui-monospace,monospace}
+.wrong,.right{padding:3px 7px;border-radius:5px;display:inline-block}
+.wrong{color:#a33622;background:#ffebe4}
+.right{color:#076649;background:#e1f5e8}
+footer{margin:7px 0 0}
+@media(max-width:1110px){
+ article{grid-template-columns:1fr}
+ #stages button{padding:10px}
+ #stages span{font-size:13px}
+}
+@media(max-width:840px){
+ #stages{grid-template-columns:repeat(3,1fr)}
+ header,.row,#insight{flex-wrap:wrap}
+ #insight{gap:6px}
+ #insight b{flex-basis:100%}
+ #next{width:100%;text-align:center}
+}
+@media(max-width:540px){
+ #stages{grid-template-columns:repeat(2,1fr)}
+ #stages b{font-size:15px}
+ section{padding:12px}
+ h2{flex-wrap:wrap;gap:3px}
+ #requests thead{display:none}
+ #requests tr{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #e8ebe6}
+ #requests td:first-child{grid-column:1/-1}
+ #requests tr td,#requests tr:last-child td{border:none}
+ #requests td:not(:first-child){padding:0 0 12px}
+ #requests td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;font-weight:500}
+ #schedule{font-size:14px}
+}
+</style>
+<main>
+<header>Niural &nbsp; / &nbsp; DevFest Nepal 2026 <a href="/">← Single-task lab</a></header>
+<div class="row">
+  <div><h1>Can you save all three?</h1>
+  <p>Replay · Gemma 4 E2B · Each task loses its first save. Each stage keeps the earlier changes.</p></div>
+  <button id="next">Run baseline →</button>
+</div>
+<nav id="stages" aria-label="Compare completed stages"></nav>
+<p id="error" role="alert"></p>
+<div id="insight" role="status"><b id="headline"></b><p id="reason"></p></div>
+<article>
+  <section>
+    <h2>Three requests <span id="hint"></span></h2>
+    <table id="requests">
+      <thead><tr><th>Request</th><th>Picked</th><th>Saved</th><th>Goal</th><th>Tokens</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Session schedule <span>Simulated</span></h2>
+    <table id="schedule">
+      <thead><tr><th>ID</th><th>Time</th><th>Type</th><th>Title</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+</article>
+<footer>Replay uses recordings. Tokens include model input and output across all three requests, including misses. The grader keeps the answer key out of the prompt.</footer>
+</main>
+<script>
+const tasks = /*TASKS*/, sessions = /*SESSIONS*/, stages = Object.entries(/*STAGES*/);
+const labels = {baseline:'Baseline', verify:'Verify the save', trim:'Trim context', reuse:'Reuse the decision', limit:'Limit valid actions'};
+const notes = {
+  start: ['Predict the IDs', 'Match each request to the schedule. Then run the baseline. The agent will choose one session per request and stop when the tool says “accepted”.'],
+  baseline: ['Accepted, then lost', 'The tool says “accepted” even when the save disappears. The first two choices match the goals, but all three agendas are empty. What should the agent check?'],
+  verify: ['Saved the wrong ID', 'Python reads the agenda and retries once if the ID is missing. Two requests succeed. H8 is saved too, but it’s an afternoon talk. The request was for a morning workshop.'],
+  trim: ['Same choices, less text', 'Keep all eight sessions. Send just the ID, time, type and title instead of repeating the page layout and venue details. The model still gets called twice per request.'],
+  reuse: ['Retry only the save', 'The request and schedule haven’t changed. Python keeps the first choice and retries the save without asking Gemma again. That halves the calls, but H8 is still wrong.'],
+  limit: ['B2 or C3?', 'All three requests are for labs. Python restricts the last choice to morning labs B2 and C3. Gemma picks C3 for accessible forms. All three saves now match at the same token total.']
+};
+const el = id => document.getElementById(id);
+const runs = [];
+const number = n => n.toLocaleString('en-US');
+for (const [id, time, title, type] of sessions) {
+  const row = el('schedule').tBodies[0].insertRow();
+  for (const value of [id, time, type, title]) row.insertCell().textContent = value;
+}
+function node(tag, text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  return item;
+}
+function renderTasks(results) {
+  const table = el('requests'), body = table.tBodies[0];
+  body.replaceChildren();
+  el('hint').textContent = results ? 'Open a request for its trace' : 'One fresh agenda per task';
+  tasks.forEach((task, index) => {
+    const row = body.insertRow(), request = row.insertCell();
+    const result = results?.[index];
+    if (!result) {
+      request.textContent = task;
+      for (let i=0; i<4; i++) row.insertCell().textContent = '—';
+    } else {
+      const details = document.createElement('details');
+      const trace = result.trace.map(line => line.replace(/\s+/g,' ')).join('\n');
+      details.append(node('summary',task),node('pre',trace));
+      request.append(details);
+      const choices = result.calls.map(call => JSON.parse(call.raw).save);
+      row.insertCell().textContent = [...new Set(choices)].join(' → ');
+      const saved = node('span',result.agenda.join(', ') || 'Empty');
+      saved.className = result.success ? 'right' : 'wrong';
+      row.insertCell().append(saved);
+      row.insertCell().textContent = result.expected;
+      row.insertCell().textContent = number(result.tokens);
+    }
+    for (const cell of Array.from(row.cells).slice(1)) {
+      cell.dataset.label = table.tHead.rows[0].cells[cell.cellIndex].textContent;
+    }
+  });
+}
+let current = -1;
+function show(index) {
+  current = index;
+  for (const [i,button] of Array.from(el('stages').children).entries()) {
+    if (i === index) button.setAttribute('aria-current','step');
+    else button.removeAttribute('aria-current');
+  }
+  const name = stages[index]?.[0] || 'start';
+  const [headline, reason] = notes[name];
+  el('headline').textContent = headline;
+  el('reason').textContent = reason;
+  renderTasks(runs[index]);
+  el('next').textContent = index === stages.length-1 ? 'Start over ↻' :
+    (index+1 < runs.length ? 'Review ' : 'Run ') + labels[stages[index+1][0]].toLowerCase() + ' →';
+}
+function scoreboard() {
+  el('stages').replaceChildren();
+  stages.forEach(([name],index) => {
+    const button = document.createElement('button');
+    const results = runs[index];
+    button.append(node('b',(index + 1) + ' · ' + labels[name]));
+    button.disabled = !results;
+    if (results) {
+      const score = results.filter(r => r.success).length;
+      const tokens = results.reduce((n,r) => n + r.tokens, 0);
+      const calls = results.reduce((n,r) => n + r.calls.length, 0);
+      button.append(node('strong',score + '/' + tasks.length),
+                    node('span',number(tokens) + ' tokens · ' + calls + ' model calls'));
+      button.onclick = () => show(index);
+    } else {
+      button.append(node('strong','—'),node('span',index === runs.length ? 'Up next' : 'Pending'));
+    }
+    el('stages').append(button);
+  });
+}
+async function replay(task, flags) {
+  const response = await fetch('/run', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({case:task, mode:'replay', fault:'once', ...flags})
+  });
+  if (!response.ok) throw Error(await response.text());
+  return response.json();
+}
+el('next').onclick = async () => {
+  el('error').textContent = '';
+  if (current === stages.length-1) {
+    runs.length = 0;
+    scoreboard();
+    return show(-1);
+  }
+  if (current+1 < runs.length) return show(current+1);
+  const flags = stages[current+1][1];
+  document.querySelectorAll('button').forEach(button => button.disabled = true);
+  el('next').textContent = 'Running three tasks…';
+  try {
+    const results = await Promise.all(tasks.map((_,i) => replay(i, flags)));
+    runs.push(results);
+  } catch (error) {
+    el('error').textContent = 'Replay failed. Check the lab server and retry. ' + error.message;
+  } finally {
+    el('next').disabled = false;
+    scoreboard();
+    show(runs.length-1);
+  }
+};
+scoreboard();
+show(-1);
+</script>
+</html>

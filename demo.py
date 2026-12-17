@@ -1,15 +1,7 @@
 """Run one workshop experiment or compare the same three tasks across stages."""
 import argparse
 from statistics import median
-from lab import CASES, MODEL, run
-
-STAGES = {
-    "baseline": {},
-    "verify": dict(verify=True),
-    "trim": dict(verify=True, compact=True),
-    "reuse": dict(verify=True, compact=True, reuse=True),
-    "limit": dict(verify=True, compact=True, reuse=True, restrict=True),
-}
+from lab import CASES, MODEL, STAGES, run
 
 
 def experiment(task, stage, mode, fault):

@@ -30,6 +30,14 @@ CASES = [
     ("Save the morning workshop about accessible forms.", "C3"),
 ]
 
+STAGES = {
+    "baseline": {},
+    "verify": dict(verify=True),
+    "trim": dict(verify=True, compact=True),
+    "reuse": dict(verify=True, compact=True, reuse=True),
+    "limit": dict(verify=True, compact=True, reuse=True, restrict=True),
+}
+
 
 def observe(compact):
     lines = []
@@ -131,9 +139,15 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path != "/":
+        if self.path == "/":
+            html = (ROOT / "index.html").read_text(encoding="utf-8")
+        elif self.path == "/progress":
+            html = (ROOT / "progress.html").read_text(encoding="utf-8")
+            html = html.replace("/*STAGES*/", json.dumps(STAGES))
+            html = html.replace("/*SESSIONS*/", json.dumps(SESSIONS))
+        else:
             return self.send_error(404)
-        html = (ROOT / "index.html").read_text(encoding="utf-8").replace("/*TASKS*/", json.dumps([c[0] for c in CASES]))
+        html = html.replace("/*TASKS*/", json.dumps([c[0] for c in CASES]))
         self.send_data(html.encode(), "text/html")
 
     def do_POST(self):
