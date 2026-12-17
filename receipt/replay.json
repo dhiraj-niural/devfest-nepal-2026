@@ -1,0 +1,21 @@
+{
+  "request_sha256": "56888edb32a5be8d9d1d0e39b0c6085bfd571a97603611f9cd159f0d9080f0c7",
+  "ms": 245,
+  "input": 403,
+  "output": 46,
+  "calls": [
+    {
+      "id": "call_x7xxzmxa",
+      "function": {
+        "index": 0,
+        "name": "fill_expense",
+        "arguments": {
+          "currency": "NPR",
+          "date": "2026-12-18",
+          "merchant": "RIDGE CAFE",
+          "total": 750
+        }
+      }
+    }
+  ]
+}

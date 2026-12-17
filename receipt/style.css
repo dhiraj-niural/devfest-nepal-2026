@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{--ink:#102e29;--green:#d3fc76;--muted:#59726c;font-size:clamp(13px,min(1.35vw,2.28vh),22px)}
+body{background:#f5f5ee;margin:0;color:var(--ink);font-family:system-ui,sans-serif}
+header,.intro,.row,.trace,.switch{display:flex;align-items:center}
+header{background:var(--ink);padding:.64rem 5vw;gap:1.4rem;color:white}
+header img{width:6.5rem}
+small,header span{font:600 .7rem Menlo,monospace;letter-spacing:.085em}
+header span{color:#c4dcd2;border-left:1px solid #56706a;padding:.3rem 1.3rem}
+button{cursor:pointer;font:600 .9rem system-ui;border:none;background:none;color:inherit}
+button:disabled{cursor:wait}
+.switch{margin-left:auto;background:#24463f;border-radius:2rem;padding:.22rem}
+.switch button{padding:.35rem 1rem;border-radius:2rem;font-size:.83rem}
+.switch [aria-pressed=true],#start{background:var(--green);color:var(--ink)}
+main{width:min(90%,59rem);margin:auto}
+.intro,.row{justify-content:space-between}
+.intro{margin:1.1rem 0}
+h1,h2{margin:0;font-weight:620;letter-spacing:-.045em;font-size:2.3rem}
+h2{font-size:1.42rem}
+#source{font-size:.95rem;font-weight:550}
+#source:before{content:"";display:inline-block;border-radius:100%;background:#108157;width:.5rem;height:.5rem;margin-right:.5rem}
+article{display:grid;grid-template-columns:46fr 54fr;border:1px solid #ccd6ce;border-radius:1.25rem;overflow:hidden;background:white;box-shadow:0 .5rem 2rem #16302609}
+.paper{position:relative;display:grid;place-content:center;text-align:center;background:radial-gradient(#adbfaf 1px,transparent 1px) 0 0/1rem 1rem,#dce7dc}
+.ticket{position:relative;width:17.4rem;transform:rotate(-3deg);filter:drop-shadow(.2rem .6rem .65rem #173a3030);margin-bottom:1.35rem}
+.ticket img{display:block;width:100%;mask:linear-gradient(#000 0 0) top/100% calc(100% - 5px) no-repeat,conic-gradient(from -45deg at bottom,#000 90deg,transparent 0) bottom/12px 6px repeat-x}
+.paper small{position:absolute;bottom:.9rem;justify-self:center;color:#43635a;background:#dce7dc;padding:.15rem .4rem}
+.reading .ticket:after{content:"";position:absolute;left:-3%;width:106%;border-bottom:3px solid #117758;background:linear-gradient(transparent,#70f7ba66);height:14%;animation:scan .85s ease-in-out infinite alternate}
+@keyframes scan{from{top:-10%}to{top:84%}}
+.form{padding:1.7rem 2.25rem 1.3rem}
+#badge{border-radius:2rem;background:#edf1ef;padding:.3rem .7rem;font-size:.78rem;font-weight:600}
+#badge.warn{background:#ffdfae}
+#badge.good{background:#cbf3cd}
+label{display:block;font-size:.86rem;font-weight:550;margin-top:1.1rem}
+.pair{display:grid;grid-template-columns:2fr 3fr;gap:1rem}
+input{display:block;width:100%;border:1px solid #bacbc4;border-radius:.6rem;margin-top:.33rem;font:520 1.15rem system-ui;padding:.65rem .8rem;background:#fcfdfa;color:inherit;transition:background .25s,border-color .25s}
+input::placeholder{color:#8a9891;font-weight:400}
+input.writing{background:#ebfcd1;border-color:#6e9a4f;box-shadow:0 0 0 .16rem #aae26666}
+input.lost{background:#fff1db;border-color:#db7611;box-shadow:0 0 0 .16rem #ffc87188}
+#start{display:flex;align-items:center;justify-content:center;gap:.8rem;width:100%;border-radius:.7rem;margin:1.35rem 0 .7rem;font-size:1.05rem;height:3.1rem}
+#start span{font-size:1.4rem}#start:hover{filter:brightness(.96)}
+.note{text-align:center;font-size:.76rem;color:var(--muted)}
+.trace{background:var(--ink);color:white;padding:1.1rem 1.65rem;gap:1.45rem;margin-top:1rem;border-radius:1rem;min-height:6rem}
+strong{font-size:1.2rem;font-weight:580;letter-spacing:-.025em;color:var(--green)}
+#detail{margin-top:.3rem;font-size:.9rem;color:#e0eee6}
+.metric{border-left:1px solid #48665c;padding-left:1.35rem;min-width:8rem}
+.metric:nth-child(2){margin-left:auto;min-width:9.8rem}
+b{display:block;font-weight:500;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.metric small{font-size:.64rem;color:#bdd2cb}
+details{padding:1rem 0;font-size:.85rem;color:var(--muted)}
+summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:730px){
+header span{display:none}article{grid-template-columns:1fr}.paper{padding:1.5rem}.ticket{width:14rem}.trace,.intro{flex-wrap:wrap}.trace>div:first-child{width:100%}.metric:nth-child(2){margin:0}.form{padding:1.4rem}
+}

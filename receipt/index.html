@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Receipt to draft · Niural AI Labs</title>
+<link rel="stylesheet" href="/style.css">
+<header>
+  <img alt="Niural AI" src="/niural.png">
+  <span>DEVFEST NEPAL &nbsp; / &nbsp; 2026</span>
+  <div class="switch"><button id="live" aria-pressed="true">Live</button><button id="replay" aria-pressed="false">Replay</button></div>
+</header>
+<main>
+  <div class="intro">
+    <h1>Receipt to draft</h1>
+    <div id="source">Gemma 4 E2B &nbsp; · &nbsp; Local vision</div>
+  </div>
+  <article>
+    <section class="paper">
+      <div class="ticket"><img src="/cafe.png" alt="Synthetic receipt from Ridge Cafe in Kathmandu, dated 2026-12-18 for NPR 750.00."></div>
+      <small>SYNTHETIC RECEIPT</small>
+    </section>
+    <section class="form">
+      <div class="row"><h2>Expense draft</h2><span id="badge">Empty</span></div>
+      <label>Merchant<input id="merchant" placeholder="Business name"></label>
+      <label>Date<input id="date" placeholder="YYYY-MM-DD"></label>
+      <div class="pair">
+        <label>Currency<input id="currency" placeholder="Code"></label>
+        <label>Total<input id="total" inputmode="decimal" placeholder="0.00"></label>
+      </div>
+      <button id="start">Fill from receipt <span>→</span></button>
+      <div class="note">Local demo only · Nothing is submitted</div>
+    </section>
+  </article>
+  <section class="trace">
+    <div role="status"><strong id="status">Ready to read the image</strong>
+      <div id="detail">The demo will intentionally drop the first total.</div>
+    </div>
+    <div class="metric"><b id="speed">—</b><small id="speedLabel">MODEL REQUEST</small></div>
+    <div class="metric"><b id="elapsed">—</b><small>TO REVIEW</small></div>
+  </section>
+  <details hidden><summary>Inspect tool call and field checks</summary><pre></pre></details>
+</main>
+<script src="/app.js"></script>
+</html>
