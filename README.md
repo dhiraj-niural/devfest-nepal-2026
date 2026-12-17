@@ -10,6 +10,10 @@ Can a small local model save the right session when the first write disappears? 
 
 **Trying the lab on a smaller laptop?** You can do the entire coding exercise in Replay without downloading a model. From the extracted folder, run `python3 lab.py` (Windows: `py -3 lab.py`), open [the lab](http://127.0.0.1:8787) and select **Replay**.
 
+**Compare three requests.** With the lab running, open [the five stages](http://127.0.0.1:8787/progress). Each step runs all three requests using Replay. Expand any request to see its trace. The separate coding exercise in `challenge.py` runs in your terminal. Its edits do not change the browser.
+
+**Try the optional receipt demo.** Run `python3 receipt/server.py` in another terminal and open [the expense draft](http://127.0.0.1:8790). Choose Replay for an offline run without weights. Toggle **Drop first total** to compare a clean fill and a repair. See [the receipt guide](receipt/README.md) for live mode.
+
 ## Before the workshop
 
 Bring a laptop, charger, browser and [Python 3.9+](https://www.python.org/downloads/). Select **Code → Download ZIP** on GitHub and extract the files. Open a terminal in the extracted folder. No pip packages, API key or account required.
