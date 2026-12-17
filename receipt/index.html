@@ -7,38 +7,49 @@
 <header>
   <img alt="Niural AI" src="/niural.png">
   <span>DEVFEST NEPAL &nbsp; / &nbsp; 2026</span>
+  <div id="source"></div>
   <div class="switch"><button id="live" aria-pressed="true">Live</button><button id="replay" aria-pressed="false">Replay</button></div>
 </header>
 <main>
   <div class="intro">
     <h1>Receipt to draft</h1>
-    <div id="source">Gemma 4 E2B &nbsp; · &nbsp; Local vision</div>
+    <label class="fault"><input type="checkbox" id="drop" checked>Drop first total</label>
   </div>
   <article>
     <section class="paper">
-      <div class="ticket"><img src="/cafe.png" alt="Synthetic receipt from Ridge Cafe in Kathmandu, dated 2026-12-18 for NPR 750.00."></div>
+      <div class="ticket">
+        <img src="/cafe.png" alt="Synthetic receipt from Ridge Cafe in Kathmandu, dated 2026-12-18 for NPR 750.00.">
+        <i id="src-merchant"></i><i id="src-date"></i><i id="src-currency"></i><i id="src-total"></i>
+      </div>
       <small>SYNTHETIC RECEIPT</small>
     </section>
     <section class="form">
-      <div class="row"><h2>Expense draft</h2><span id="badge">Empty</span></div>
+      <div class="row"><h2>Expense draft</h2><span id="badge"></span></div>
       <label>Merchant<input id="merchant" placeholder="Business name"></label>
       <label>Date<input id="date" placeholder="YYYY-MM-DD"></label>
       <div class="pair">
         <label>Currency<input id="currency" placeholder="Code"></label>
         <label>Total<input id="total" inputmode="decimal" placeholder="0.00"></label>
       </div>
-      <button id="start">Fill from receipt <span>→</span></button>
-      <div class="note">Local demo only · Nothing is submitted</div>
+      <div class="note">Local draft only · Nothing is submitted</div>
     </section>
   </article>
   <section class="trace">
-    <div role="status"><strong id="status">Ready to read the image</strong>
-      <div id="detail">The demo will intentionally drop the first total.</div>
-    </div>
+    <div role="status"><strong id="status"></strong><div id="detail"></div></div>
     <div class="metric"><b id="speed">—</b><small id="speedLabel">MODEL REQUEST</small></div>
-    <div class="metric"><b id="elapsed">—</b><small>TO REVIEW</small></div>
+    <div class="metric"><b id="tokens">—</b><small id="tokenLabel">TOKENS</small></div>
+    <div class="metric"><b>$0</b><small>EXTERNAL API</small></div>
   </section>
+  <form id="bar">
+    <svg aria-hidden="true" viewBox="0 0 36 36"><path d="M15 4Q17 16 29 18Q17 20 15 33Q13 20 1 18Q13 16 15 4M29 0Q30 6 36 7Q30 8 29 14Q28 8 22 7Q28 6 29 0"/></svg>
+    <input id="command" maxlength="180" aria-label="Expense command" autocomplete="off" placeholder="Turn this receipt into an expense draft.">
+    <button id="start">Run ↑</button>
+  </form>
   <details hidden><summary>Inspect tool call and field checks</summary><pre></pre></details>
 </main>
+<div id="pointer" aria-hidden="true">
+  <svg viewBox="0 0 32 34"><path d="M2 2L29 14L17 18L12 31Z" fill="#176d55" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>
+  <span>Agent</span>
+</div>
 <script src="/app.js"></script>
 </html>

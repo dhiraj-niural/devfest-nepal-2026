@@ -20,6 +20,13 @@ class ReceiptTests(unittest.TestCase):
         with patch("server.MODEL", "other-model"), self.assertRaises(ValueError):
             server.run("replay")
 
+    def test_command_is_part_of_request(self):
+        command = "Read the receipt and draft the expense."
+        payload = json.loads(server.request_bytes(command))
+        self.assertTrue(payload["messages"][0]["content"].startswith(command))
+        with self.assertRaises(ValueError):
+            server.run("replay", command)
+
     def test_prompt_has_image_and_no_answer_key(self):
         payload = json.loads(server.request_bytes())
         self.assertTrue(payload["messages"][0].pop("images")[0])

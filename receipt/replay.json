@@ -1,11 +1,11 @@
 {
-  "request_sha256": "56888edb32a5be8d9d1d0e39b0c6085bfd571a97603611f9cd159f0d9080f0c7",
-  "ms": 245,
-  "input": 403,
+  "request_sha256": "31c87eb99312225f45f109be835dfb82c1c117fd9a05310838efd8fed6d5626d",
+  "ms": 232,
+  "input": 408,
   "output": 46,
   "calls": [
     {
-      "id": "call_x7xxzmxa",
+      "id": "call_n13idge7",
       "function": {
         "index": 0,
         "name": "fill_expense",

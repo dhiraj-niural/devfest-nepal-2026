@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent
 OLLAMA = "http://127.0.0.1:%d/api/chat" % int(os.getenv("OLLAMA_PORT", "11434"))
 ADDRESS = ("127.0.0.1", 8790)
 MODEL = "gemma4:e2b-it-q4_K_M"
+COMMAND = "Turn this receipt into an expense draft."
 FIELDS = {
     "merchant": {"type": "string"},
     "date": {"type": "string", "description": "YYYY-MM-DD"},
@@ -20,14 +21,14 @@ FIELDS = {
 }
 
 
-def request_bytes():
+def request_bytes(command=COMMAND):
     image = base64.b64encode((ROOT / "cafe.png").read_bytes()).decode()
     payload = {
         "model": MODEL, "stream": False, "think": False,
         "options": {"temperature": 0, "num_ctx": 2048, "num_predict": 96},
         "messages": [{
             "role": "user", "images": [image],
-            "content": "Read the receipt. Call fill_expense once. Copy merchant exactly as printed.",
+            "content": command + "\nCall fill_expense once. Copy merchant exactly as printed.",
         }],
         "tools": [{"type": "function", "function": {
             "name": "fill_expense", "description": "Fill an expense draft.",
@@ -50,8 +51,10 @@ def infer(data):
     }
 
 
-def run(mode):
-    data = request_bytes()
+def run(mode, command=COMMAND):
+    if not isinstance(command, str) or not command.strip() or len(command) > 180:
+        raise ValueError("Enter a command up to 180 characters long.")
+    data = request_bytes(command)
     if mode == "live":
         result = infer(data)
     elif mode == "replay":
@@ -101,7 +104,11 @@ class Handler(BaseHTTPRequestHandler):
                 or self.path not in ("/live", "/replay")):
             return self.send_error(403)
         try:
-            result = run(self.path[1:])
+            size = int(self.headers.get("Content-Length", 0))
+            if not 0 < size <= 2048:
+                return self.send_error(400)
+            command = json.loads(self.rfile.read(size))["command"]
+            result = run(self.path[1:], command)
             self.send(200, "application/json", json.dumps(result).encode())
         except (OSError, KeyError, ValueError, TypeError) as error:
             self.log_error("%s", error)

@@ -6,8 +6,8 @@ Can a small vision model fill an expense form when a field silently drops its va
 
 From the lab root, run `python3 receipt/server.py` (Windows `py -3 receipt/server.py`). Open [127.0.0.1:8790](http://127.0.0.1:8790). Use this exact address. Stop the server with Ctrl+C. Requires Python 3.9+ and a browser.
 
-- **Replay** works without Ollama. Select Replay and click **Replay recorded call**. The image, model, prompt, tool schema and settings must match the capture. The model time and tokens come from that earlier run.
-- **Live** uses Ollama and `gemma4:e2b-it-q4_K_M` on the same machine. Follow the [model setup](../README.md#before-the-workshop). Set `OLLAMA_PORT` before starting the server if your local port differs from 11434. Click **Fill from receipt**. A failed call stops the run. Select Replay manually if needed.
+- **Replay** works without Ollama. Select Replay and click **Replay** in the command bar. The image, model, prompt, tool schema and settings must match the capture. The model time and tokens come from that earlier run.
+- **Live** uses Ollama and `gemma4:e2b-it-q4_K_M` on the same machine. Follow the [model setup](../README.md#before-the-workshop). Set `OLLAMA_PORT` before starting the server if your local port differs from 11434. Type a request or leave the default command in place and press Enter. A failed call stops the run. Select Replay manually if needed.
 
 ## Watch the total
 
@@ -22,4 +22,4 @@ Expand **Inspect tool call and field checks** for the raw arguments, token count
 
 In [app.js](app.js), set `dropFirstTotal` to `false`. Refresh and inspect the trace. Which check tells you no retry is necessary?
 
-Run `python3 receipt/check.py` from the lab root for four offline tests of the model request and replay contract. To check the browser, run Replay and look for exactly one retry and two reads in the trace.
+Run `python3 receipt/check.py` from the lab root for five offline tests of the model request and replay contract. To check the browser, run Replay and look for exactly one retry and two reads in the trace.

@@ -1,9 +1,11 @@
 const byId = id => document.getElementById(id);
 const fields = ["merchant", "date", "currency", "total"];
 const inspect = document.querySelector("details");
-const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+const command = byId("command");
+const pointer = byId("pointer");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pause = ms => new Promise(resolve => setTimeout(resolve, reduced ? 0 : ms));
 let mode = "live";
-const dropFirstTotal = true;
 
 function stage(badge, status, detail, tone = "") {
   byId("badge").className = tone;
@@ -14,6 +16,7 @@ function stage(badge, status, detail, tone = "") {
 
 function reset(next) {
   mode = next;
+  const replay = mode === "replay";
   for (const key of ["live", "replay"]) {
     byId(key).setAttribute("aria-pressed", key === mode);
   }
@@ -23,94 +26,150 @@ function reset(next) {
   }
   inspect.hidden = true;
   inspect.open = false;
-  const replay = mode === "replay";
-  byId("source").textContent = replay ? "Replay · Recorded Gemma 4 E2B call" : "Gemma 4 E2B · Local vision";
-  byId("speedLabel").textContent = replay ? "HISTORICAL CALL" : "MODEL REQUEST";
-  byId("elapsed").textContent = byId("speed").textContent = "—";
-  byId("start").textContent = replay ? "Replay recorded call →" : "Fill from receipt →";
-  stage("Empty", replay ? "Replay · No live inference" : "Ready to read the image",
-        dropFirstTotal ? "The demo will intentionally drop the first total." : "All writes enabled.");
+  command.readOnly = replay;
+  if (replay) command.value = command.placeholder;
+  byId("source").textContent = replay ? "Gemma 4 E2B · Recorded" : "Gemma 4 E2B · Local vision";
+  byId("speedLabel").textContent = replay ? "PAST REQUEST" : "MODEL REQUEST";
+  byId("tokenLabel").textContent = replay ? "PAST TOKENS" : "TOKENS";
+  byId("tokens").textContent = byId("speed").textContent = "—";
+  byId("start").textContent = replay ? "Replay ↑" : "Run ↑";
+  stage("Empty", replay ? "Replay · No live inference" : "Ready to read the receipt",
+        "One image · Four fields · Local draft");
 }
 
-// Acknowledgement alone can't prove that the input held its value.
-function write(key, value, drop = false) {
-  if (!drop) byId(key).value = value;
+// The pointer illustrates DOM writes. Coordinates on this fixed receipt are in style.css.
+function point(element, x, y) {
+  const rect = element.getBoundingClientRect();
+  return "translate(" + (rect.left + x * rect.width) + "px," + (rect.top + y * rect.height) + "px)";
+}
+
+function appear() {
+  pointer.style.transform = point(byId("start"), .48, .58);
+  pointer.classList.add("moving");
+}
+
+async function travel(target, x, y, duration) {
+  if (reduced || pointer.offsetWidth === 0) return;
+  const from = pointer.style.transform;
+  const to = point(target, x, y);
+  const move = pointer.animate([{transform: from}, {transform: to}], {
+    duration, easing: "cubic-bezier(.32,0,.1,1)"
+  });
+  pointer.style.transform = to;
+  await move.finished;
+}
+
+async function write(key, value, drop = false) {
+  const field = byId(key);
+  const mark = byId("src-" + key);
+  mark.className = "active";
+  await travel(mark, .9, .82, 235);
+  await pause(110);
+  await travel(field, .75, .66, 260);
+  field.className = "writing";
+  field.value = "";
+  for (const character of value) {
+    field.value += character;
+    await pause(25);
+  }
+  await pause(135);
+  if (drop) field.value = "";
+  field.className = mark.className = "";
   return "accepted";
 }
 
-function readBack(expected, trace) {
-  const actual = Object.fromEntries(fields.map(key => [key, byId(key).value]));
-  const missing = fields.filter(key => actual[key] !== expected[key]);
+async function readBack(expected, trace) {
+  const actual = {};
+  const missing = [];
+  for (const key of fields) {
+    const field = byId(key);
+    actual[key] = field.value;
+    if (actual[key] === expected[key]) {
+      field.className = "checked";
+    } else {
+      missing.push(key);
+      field.className = "lost";
+    }
+    await pause(100);
+  }
   trace.push({actual, missing});
   return missing;
 }
 
-async function fillExpense(args, trace) {
+async function fillExpense(args, trace, drop) {
   const expected = {...args, total: args.total.toFixed(2)};
-  stage("Filling", "fill_expense · 4 fields", "The browser applies the tool arguments.");
-  for (const key of fields) {
-    byId(key).className = "writing";
-    trace.push({key, value: expected[key], result: write(key, expected[key], dropFirstTotal && key === "total")});
-    await pause(285);
-    byId(key).className = "";
+  for (const [index, key] of fields.entries()) {
+    stage("Filling", "Filling " + key + " · " + (index + 1) + " of 4", "Gemma called fill_expense once.");
+    const result = await write(key, expected[key], drop && key === "total");
+    trace.push({key, value: expected[key], result});
   }
-  const missing = readBack(expected, trace);
+  stage("Checking", "Checking all four fields", "Comparing draft values with the tool call.");
+  const missing = await readBack(expected, trace);
   if (missing.length) {
-    for (const key of missing) byId(key).className = "lost";
-    stage("Check failed", "Accepted, but the total is blank", "Read-back caught the dropped field. Reusing the same call…", "warn");
-    await pause(1300);
+    stage("Check failed", "Accepted, but the total is blank", "The first write lost the total. Retrying that field…", "warn");
+    await pause(1180);
+    stage("Repairing", "Restoring the total", "Reusing the same value · No new model call");
     for (const key of missing) {
-      byId(key).className = "writing";
-      trace.push({retry: key, result: write(key, expected[key])});
+      trace.push({retry: key, result: await write(key, expected[key])});
     }
-    if (readBack(expected, trace).length) throw Error("Read-back failed after one retry.");
+    if ((await readBack(expected, trace)).length) throw Error("Read-back failed after one retry.");
   }
   return missing.length;
 }
 
-async function start() {
+async function start(event) {
+  event.preventDefault();
   reset(mode);
+  command.value = command.value.trim() || command.placeholder;
+  command.blur();
   const live = mode === "live";
   const began = performance.now();
-  const controls = document.querySelectorAll("button");
+  const controls = document.querySelectorAll("button, #drop");
   controls.forEach(el => el.disabled = true);
+  command.readOnly = true;
   fields.forEach(key => byId(key).readOnly = true);
-  byId("start").textContent = live ? "Reading image…" : "Loading replay…";
+  byId("start").textContent = "Running…";
   stage("Reading", live ? "Gemma 4 E2B is reading the image" : "Loading a recorded tool call",
         live ? "One local request to Ollama" : "No live inference");
   document.body.classList.add("reading");
+  appear();
   let received = false;
   try {
-    const res = await fetch("/" + mode, {method: "POST"});
+    const res = await fetch("/" + mode, {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({command: command.value})
+    });
     if (!res.ok) throw Error();
     const result = await res.json();
     received = true;
     byId("speed").textContent = result.ms + " ms";
+    byId("tokens").textContent = result.input + result.output;
     document.body.classList.remove("reading");
-    byId("start").textContent = "Filling and checking…";
     const trace = [];
     const call = result.calls[0].function;
     if (call.name !== "fill_expense") throw Error("Unexpected tool.");
-    const retries = await fillExpense(call.arguments, trace);
-    byId("elapsed").textContent = ((performance.now() - began) / 1000).toFixed(2) + " s";
-    stage("4 / 4 match", retries ? "Total restored · Ready for review" : "Ready for review",
+    const retries = await fillExpense(call.arguments, trace, byId("drop").checked);
+    const elapsed = ((performance.now() - began) / 1000).toFixed(2);
+    stage("4 / 4 match", (retries ? "Total restored" : "Ready for review") + " · " + elapsed + " s",
           (live ? "1 model call" : "1 recorded call") +
           (retries ? " · 1 field retry" : " · No retries") + " · 0 extra model calls", "good");
-    document.querySelector("pre").textContent = JSON.stringify({result, trace}, null, 2);
+    document.querySelector("pre").textContent = JSON.stringify({command: command.value, result, trace}, null, 2);
     inspect.hidden = false;
   } catch (error) {
     stage("Stopped", received ? error.message : live ? "Live call failed" : "Replay unavailable",
           received ? "Review the fields manually." : live ? "Check Ollama and the model tag, or select Replay." : "Check the recording and image.", "warn");
   } finally {
+    pointer.classList.remove("moving");
     document.body.classList.remove("reading");
     fields.forEach(key => byId(key).readOnly = false);
+    command.readOnly = !live;
     controls.forEach(el => el.disabled = false);
-    byId("start").textContent = live ? "Run again ↻" : "Replay again ↻";
+    byId("start").textContent = live ? "Run ↑" : "Replay ↑";
   }
 }
 
-if (!dropFirstTotal) reset(mode);
-byId("start").onclick = start;
+reset(mode);
+byId("bar").onsubmit = start;
 for (const key of ["live", "replay"]) byId(key).onclick = () => reset(key);
 for (const key of fields) byId(key).oninput = () => {
   fields.forEach(id => byId(id).className = "");
