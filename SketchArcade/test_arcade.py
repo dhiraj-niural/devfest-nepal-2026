@@ -127,8 +127,9 @@ class IdeaTests(unittest.TestCase):
         with patch("SketchArcade.model.post") as network:
             games = saved_games()
             network.assert_not_called()
-        self.assertEqual(len(games), 6)
-        _, riddle, reversal, nepali, robot, finale = games
+        self.assertEqual(len(games), 7)
+        _, riddle, reversal, nepali, robot, finale, cat = games
+        self.assertEqual(cat["plan"]["names"], dict(A="Cat", B="Star", C="Clock"))
         self.assertEqual(riddle["plan"]["names"], dict(A="Triangle", B="Square", C="Circle"))
         self.assertEqual(reversal["plan"]["names"], dict(A="Triangle", B="Circle", C="Square"))
         self.assertTrue(nepali["idea"].startswith("म एउटा त्रिकोण"))

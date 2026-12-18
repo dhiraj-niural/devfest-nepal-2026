@@ -2,3 +2,6 @@
 *.png binary
 *.ttf binary
 *.html text eol=lf
+
+# The self-contained site is generated from Stage and its checked fixtures.
+docs/index.html text eol=lf linguist-generated=true

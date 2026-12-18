@@ -1,0 +1,207 @@
+{
+  "idea": "I am a cat. I catch a star and dodge a clock. Use the exact names Cat, Star, Clock.",
+  "plan": {
+    "names": {
+      "A": "Cat",
+      "B": "Star",
+      "C": "Clock"
+    },
+    "title": "Star Catch Dash",
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Turn the user's idea into a tiny original arcade game. Call invent_cast once.\nA is the player. B is something A wants to catch. C is something A should dodge.\nInvent three different, easy-to-draw subjects that tell a little story. If the user suggests subjects, use them. If asked for characters, ALL THREE must be living characters with personalities. Give each a specific animal or creature and a job. Treat references as inspiration for original designs only. Avoid existing characters, logos and public figures.\nFor each card give a concrete visual description in 3 to 10 words, starting with the subject. Give each a different silhouette, using simple shapes and expressive faces. No card letters in the descriptions.\ntitle is a playful two to four word game title.\nIdea: I am a cat. I catch a star and dodge a clock. Use the exact names Cat, Star, Clock.",
+      "ms": 2922,
+      "response": {
+        "id": "chatcmpl-4IWTNUZVBHADOOOSD6JZVKX2DW",
+        "object": "chat.completion",
+        "created": 1797583092,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_70g2lit4",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "invent_cast",
+                    "arguments": "{\"A\":\"Cat\",\"B\":\"Star\",\"C\":\"Clock\",\"title\":\"Star Catch Dash\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 286,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 35,
+          "total_tokens": 321
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M30.0 35.0a20.0 20.0 0 1 0 40.0 0a20.0 20.0 0 1 0 -40.0 0Z",
+      "M35.0 15.0 45.0 15.0 40.0 30.0Z",
+      "M65.0 15.0 55.0 15.0 60.0 30.0Z",
+      "M 30 55 Q 50 75, 70 55 L 70 85 Q 50 95, 30 85 Z",
+      "M38.0 35.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0Z",
+      "M58.0 35.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0Z",
+      "M50.0 40.0 48.0 45.0 52.0 45.0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Cat",
+      "ms": 3315,
+      "response": {
+        "id": "chatcmpl-BX6RNYZBHH5GZKMPCXQIPHSTND",
+        "object": "chat.completion",
+        "created": 1797583096,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Head (Circle) -->\n  <circle cx=\"50\" cy=\"35\" r=\"20\"/>\n  <!-- Ears (Triangles/Polygons) -->\n  <polygon points=\"35,15 45,15 40,30\" />\n  <polygon points=\"65,15 55,15 60,30\" />\n  <!-- Body (Rounded Rectangle/Path approximation) -->\n  <path d=\"M 30 55 Q 50 75, 70 55 L 70 85 Q 50 95, 30 85 Z\" />\n  <!-- Face details (Eyes - small circles) -->\n  <circle cx=\"40\" cy=\"35\" r=\"2\"/>\n  <circle cx=\"60\" cy=\"35\" r=\"2\"/>\n  <!-- Nose (Small triangle/line) -->\n  <polygon points=\"50,40 48,45 52,45\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 292,
+          "total_tokens": 405
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Star",
+      "ms": 1503,
+      "response": {
+        "id": "chatcmpl-CXUWUAYHMS5OQOZ7646HG4VLLS",
+        "object": "chat.completion",
+        "created": 1797583097,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 136,
+          "total_tokens": 249
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M5.0 50.0a45.0 45.0 0 1 0 90.0 0a45.0 45.0 0 1 0 -90.0 0Z",
+      "M47.0 50.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M50.0 50.0L50.0 25.0",
+      "M50.0 50.0L50.0 75.0",
+      "M50.0 50.0L50.0 50.0"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Clock",
+      "ms": 2019,
+      "response": {
+        "id": "chatcmpl-7TLZDWXNTTQ4L4IUY7WVXYEHHT",
+        "object": "chat.completion",
+        "created": 1797583099,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Outer circle for the clock face -->\n  <circle cx=\"50\" cy=\"50\" r=\"45\" />\n  <!-- Center point -->\n  <circle cx=\"50\" cy=\"50\" r=\"3\" />\n  <!-- Hour hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"25\" />\n  <!-- Minute hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"75\" />\n  <!-- Second hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"1\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 231,
+          "total_tokens": 344
+        }
+      }
+    }
+  },
+  "read": {
+    "model": "gemma4:e2b-it-q4_K_M",
+    "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "image_hash": "e035ff2e54092565f12e7616e6d8d7f7027a11068163576545f7b7c2401c9c32",
+    "prompt": "Name the three drawings from left to right. Give just three short names separated by commas.",
+    "ms": 166,
+    "response": {
+      "id": "chatcmpl-VSE3F7JO77HR645PAGRF2PFI6U",
+      "object": "chat.completion",
+      "created": 1797583115,
+      "model": "gemma4:e2b-it-q4_K_M",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Face, Star, Dial"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 6,
+        "total_tokens": 180
+      }
+    }
+  }
+}

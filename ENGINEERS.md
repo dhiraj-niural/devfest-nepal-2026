@@ -1,19 +1,26 @@
-# Helping a pair get started
+# Check a demo download
 
-Use a fresh copy of the [workshop ZIP](https://github.com/dhiraj-niural/devfest-nepal-2026/archive/refs/heads/main.zip). Extract it once and open a terminal in **PacketRace**. Participants only need Python 3.9 or newer. If someone opens a booking exercise, they have the earlier download.
+Start from a clean extracted ZIP. Open **docs/index.html** directly. Disconnecting from the internet is optional. No model is required.
 
-| Time | What to check |
-|---|---|
-| 0–9 min | Dhiraj shows saved Sketch Arcade rounds 2–5 and the route vote. Help pairs find PacketRace. No model installation is needed. |
-| 9–14 min | Run `python3 challenge.py` and then `python3 reliability.py`. The starter gives 2/5 and 35/80. The first command deliberately exits with code 1. |
-| 14–24 min | Edit only `choose`. Exclude closed routes and add both delays. Keeping the prediction if no route remains gives 4/5 and 60/80. |
-| 24–29 min | Swap keyboards. Return the string `'None'` when every route is closed. Check 5/5 and 65/80 on the same responses. |
-| 29–34 min | Find the note where only Park works. Ask why a correct sum still gives the wrong route. |
-| 34–45 min | Compare results with the room. Save setup questions for after the discussion. |
+1. In Sketch Arcade, watch Gemma’s saved **Cat and clock** drawings appear. Play the game. Check movement with the arrow keys or a drag. Open **Voice studio** and click **Replay voice** once. Check that the synthetic diner request plays and a new game appears.
+2. In Packet Race, choose the first map and message. Listen and vote. Reveal five recorded attempts. They all pick River. Hill takes 9 ms and wins.
+3. In Receipt, keep the dropped total enabled. Restore the missing value. Look for NPR 750.00 and one recorded call.
+4. In the bonus booking demo, choose the accessible forms workshop. Check the saved session against the request. Restricting the eligible IDs allows the recorded agent to save C3.
+5. In the retry comparison, pick one missed closure and k = 2. At least one attempt succeeds in 10 of 10 pairs. Both succeed in 6 of 10 pairs. This example uses separate transcription and decision calls.
 
-## If someone gets stuck
+## Automated offline checks
 
-- On Windows, use `py -3 challenge.py` followed by `py -3 reliability.py`. Check the folder contains both files. Run each command separately.
-- Without Python, open **PacketRace/Packet Race.html** and select **Optimize**. Browser replay shows the reference solution. Check personal edits in the terminal.
-- To rehearse the opening, open **SketchArcade/Sketch Arcade.html**, choose **Saved games** and start at round 2. In round 5 expand the picture question after a vote. That fifth request ran separately from the four used to build the game.
-- For a rehearsal check, try an unfamiliar laptop and record the OS, Python version, starting scores and any confusing steps. No minimum RAM for local inference has been verified.
+Use Python 3.9+ with the standard library. On Windows use `py -3` for `python3`. The server tests open a temporary loopback port. No test requires a model or internet access.
+
+```sh
+python3 -m unittest Stage.test_show SketchArcade.test_arcade
+cd PacketRace
+python3 -m unittest
+python3 audit/score.py
+```
+
+In **PacketRace**, check the optional exercise separately. Run `python3 challenge.py` for 2/5 and an intentional exit code of 1. Then run `python3 reliability.py` for 35/80. The browser uses the reference implementation. The terminal scores your edits.
+
+## Optional live check
+
+Follow [local setup](README.md). Try a typed idea, a voice note with permission, a live route, a booking and an expense draft. If a request fails, return to the recorded action without restarting. Report OS, browser, Python, model tag, runtime version, memory and the first failed step. Separate recorded outcomes from live results. Avoid recording or sharing personal prompts or voice samples.

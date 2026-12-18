@@ -46,7 +46,8 @@ def saved_games():
     games = []
     for key, title in [("warmup", "Direct rules"), ("riddle", "The riddle"),
                        ("switch", "Reverse the roles"), ("nepali", "Switch to Nepali"),
-                       ("robot", "The surprise"), ("smile", "A familiar face")]:
+                       ("robot", "The surprise"), ("smile", "A familiar face"),
+                       ("cat", "Cat and clock")]:
         game = json.loads((directory / f"{key}.json").read_text(encoding="utf-8"))
         validate_cast(game, drawing.IDEA + "\nIdea: " + game["idea"])
         png = (directory / f"{key}.png").read_bytes()
