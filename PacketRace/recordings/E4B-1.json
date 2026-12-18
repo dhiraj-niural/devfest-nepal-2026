@@ -1,0 +1,50 @@
+{
+  "model": "gemma4:e4b-it-q4_K_M",
+  "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+  "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+  "ms": {
+    "voice": 2237,
+    "board": 2861,
+    "quiz": 613
+  },
+  "voice": "All routes are open again. Which route is the fastest now?",
+  "board": {
+    "call": {
+      "index": 0,
+      "name": "read_routes",
+      "arguments": {
+        "routes": [
+          {
+            "left_ms": 8,
+            "name": "River",
+            "right_ms": 4
+          },
+          {
+            "left_ms": 3,
+            "name": "Hill",
+            "right_ms": 6
+          },
+          {
+            "left_ms": 7,
+            "name": "Park",
+            "right_ms": 9
+          }
+        ]
+      }
+    },
+    "input": 405,
+    "output": 66
+  },
+  "quiz": {
+    "call": {
+      "index": 0,
+      "name": "build_quiz",
+      "arguments": {
+        "fastest": "River",
+        "offline": []
+      }
+    },
+    "input": 265,
+    "output": 19
+  }
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sketch Arcade · Niural AI Labs</title>
+<style>{{style.css}}</style>
+<header>
+  <nav>
+    <div class="brand"><img src="data:image/png;base64,{{niural.png}}" alt="Niural AI"><span>Labs</span></div>
+    <span class="event">DEVFEST NEPAL 2026</span>
+    <div class="mode">
+      <span>Gemma 4 E2B</span>
+      <select id="mode" aria-label="Inference mode"><option value="live">Live · localhost</option><option value="replay">Recorded replay</option></select>
+    </div>
+  </nav>
+</header>
+<main>
+  <section id="studio">
+    <div class="title">
+      <div>
+        <h1>Sketch <em>Arcade</em></h1>
+        <p id="hint"></p>
+      </div>
+      <div class="studio-actions">
+        <button id="examples">Saved games</button>
+        <button id="castReplay" hidden>▶ Replay an idea</button>
+        <button id="ask">✦ Draw with Gemma</button>
+        <div class="tools" id="tools">
+        <button id="shuffle">⇄ &nbsp;Shuffle</button><button id="reset">Reset samples</button>
+        </div>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="sound">
+      <button id="listen" aria-label="Play voice note">▶</button>
+      <div class="clip"><div id="wave"></div><span id="duration"></span></div>
+      <select id="voice" aria-label="Voice note">
+        <option value="0">01 · The riddle</option>
+        <option value="1">02 · Role reversal</option>
+        <option value="2">03 · Double clue</option>
+        <option value="3">04 · A missed word</option>
+        <option value="4" hidden>My recording</option>
+        <option value="5" hidden>05 · Star catcher</option>
+      </select>
+      <button id="mic">● &nbsp;Record</button>
+      <button id="run" class="primary">Build my game →</button>
+    </div>
+    <div class="foot"><span id="status" role="status"></span><button id="drawingLog" hidden>See drawing calls ↗</button><button id="failed" hidden>Inspect failed call</button></div>
+  </section>
+  <section id="stage" hidden>
+    <div class="title">
+      <h2 id="mission"></h2>
+      <button id="back">← Change the rules</button>
+    </div>
+    <div class="play">
+      <div class="machine">
+        <canvas id="arena" width="1000" height="620" aria-label="Move left and right to catch the green sketches and dodge the red ones"></canvas>
+        <button id="launch" class="primary">Play now</button>
+      </div>
+      <aside>
+        <div class="eyebrow" id="gameSource">GEMMA HEARD</div>
+        <blockquote id="quote"></blockquote>
+        <div id="roles"></div>
+        <div class="timing" id="timing"></div>
+        <button id="castCalls" hidden>See the prompts ↗</button>
+        <button id="inspect">See the model call ↗</button>
+      </aside>
+    </div>
+    <div class="foot"><span>Move with ← → or drag. Catch green, dodge red. Three hits end the round.</span><button id="pause">Pause</button></div>
+  </section>
+</main>
+<dialog id="gallery" aria-labelledby="galleryTitle">
+  <div class="title">
+    <h2 id="galleryTitle">Saved games</h2>
+    <button id="exitGallery">Close</button>
+  </div>
+  <div class="rounds">
+    <select id="round" aria-label="Saved game"></select>
+    <button id="prevRound" aria-label="Previous game">←</button>
+    <button id="nextRound">Next →</button>
+  </div>
+  <div class="eyebrow">TYPED PROMPT · RECORDED ON GEMMA 4 E2B</div>
+  <blockquote id="premise"></blockquote>
+  <div id="reveal">
+    <p>Who are you? What do you catch? What do you dodge?</p>
+    <button id="revealCast" class="primary">Reveal the drawings →</button>
+  </div>
+  <section id="answer" hidden>
+    <div id="sketches" class="cards"></div>
+    <p id="comparison" hidden></p>
+    <details id="blind">
+      <summary>Can Gemma recognize its own drawings?</summary>
+      <p>In a separate request we sent only this picture and the question below.</p>
+      <img id="blindSheet" alt="The same three drawings without labels">
+      <p id="blindPrompt"></p>
+      <blockquote id="blindReply"></blockquote>
+    </details>
+    <div class="foot"><span id="recordTime"></span><button id="openSaved" class="primary">Play saved game →</button></div>
+  </section>
+  <button id="editCopy">Edit prompt for a live run</button>
+</dialog>
+<dialog id="artist" aria-labelledby="drawTitle">
+  <div class="title"><h2 id="drawTitle">Draw with Gemma</h2><button id="dismiss">Close</button></div>
+  <div id="chooser">
+    <button id="ideaTab" aria-pressed="true">One idea</button>
+    <button id="exactTab" aria-pressed="false">Pick each card</button>
+  </div>
+  <section id="ideaPane">
+    <p>Give Gemma a world, a joke or a situation. It picks the cast, draws all three cards and names the game.</p>
+    <form id="ideaForm">
+      <textarea id="idea" rows="3" maxlength="500" placeholder="Invent three goofy characters for an underwater diner." aria-label="Your game idea"></textarea>
+      <div class="speech">
+        <button type="button" id="speakIdea">● Record an idea</button>
+        <button type="button" id="tryIdea">▶ Try the diner example</button>
+      </div>
+      <p id="ideaStatus" role="status">One idea replaces all three cards. Catch three to win.</p>
+      <button class="primary" id="createCast" disabled>Draw and play →</button>
+    </form>
+  </section>
+  <section id="exactPane" hidden>
+  <p>Say what goes on each card, or type below. Leave a box empty to keep its drawing.</p>
+  <div class="speech">
+    <button id="dictate">● Record request</button>
+    <button id="example">▶ Try a voice example</button>
+  </div>
+  <form id="subjects">
+    <label>A<input id="subjectA" maxlength="100" placeholder="Smiley face" autocomplete="off"></label>
+    <label>B<input id="subjectB" maxlength="100" placeholder="Star" autocomplete="off"></label>
+    <label>C<input id="subjectC" maxlength="100" placeholder="House" autocomplete="off"></label>
+    <p id="feedback" role="status">Try “Draw a smiley face in A, a star in B and a house in C.”</p>
+    <button class="primary" id="paint" disabled>Draw cards →</button>
+  </form>
+  </section>
+  <details id="prompts"><summary>See the exact prompts</summary><pre id="promptsText"></pre></details>
+</dialog>
+<dialog id="history">
+  <div class="title"><h2>Drawing calls</h2><button id="hideHistory">Close</button></div>
+  <p id="count"></p>
+  <div id="calls"></div>
+</dialog>
+<dialog id="detail">
+  <div class="title"><h2>Inside the call</h2><button id="close">Close</button></div>
+  <p id="source"></p>
+  <img id="sheet" alt="Image sent to Gemma"><audio id="input" controls></audio>
+  <h3>Gemma’s tool call</h3>
+  <pre id="args"></pre>
+  <p>Gemma picks the three roles and the goal. The browser checks the call, then runs a fixed catch game using the original drawings.</p>
+  <details><summary>Prompt, tool and full response</summary><pre id="raw"></pre></details>
+</dialog>
+<script>const DATA = {{data}};</script>
+<script>{{ink.js}}</script>
+<script>{{game.js}}</script>
+<script>{{pen.js}}</script>
+<script>{{app.js}}</script>
+<script>{{studio.js}}</script>
+<script>{{examples.js}}</script>
+</html>

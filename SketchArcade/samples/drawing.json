@@ -1,0 +1,224 @@
+{
+  "plan": {
+    "names": {
+      "A": "smiley face",
+      "B": "star",
+      "C": "house"
+    },
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "5c06b26cc81618f2673521f3c19053270bddac9606a1288342cfb5adfddbd3a7",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Listen to the drawing request. Assign objects to cards A, B, C. Use the named letters or in order starting with A if no letters. Call draw_cards once. Each value is a short object name only. Use an empty string for every unrequested card.",
+      "ms": 219,
+      "response": {
+        "id": "chatcmpl-WHRWOM7QDCS42UVWOVAEWKIERJ",
+        "object": "chat.completion",
+        "created": 1797546015,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_nynzoh3e",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "draw_cards",
+                    "arguments": "{\"A\":\"smiley face\",\"B\":\"star\",\"C\":\"house\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 255,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 28,
+          "total_tokens": 283
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M10.0 50.0a40.0 40.0 0 1 0 80.0 0a40.0 40.0 0 1 0 -80.0 0Z",
+      "M30.0 40.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z",
+      "M60.0 40.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z",
+      "M 35 65 Q 50 80, 65 65"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: smiley face",
+      "ms": 1925,
+      "response": {
+        "id": "chatcmpl-7C3NUHHAI2EYCKLUWIXUAQMIWZ",
+        "object": "chat.completion",
+        "created": 1797546017,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Head (Circle) -->\n  <circle cx=\"50\" cy=\"50\" r=\"40\" />\n  <!-- Eyes (Small circles) -->\n  <circle cx=\"35\" cy=\"40\" r=\"5\" />\n  <circle cx=\"65\" cy=\"40\" r=\"5\" />\n  <!-- Mouth (Arc/Curve using a path) -->\n  <path d=\"M 35 65 Q 50 80, 65 65\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 114,
+          "prompt_tokens_details": {
+            "cached_tokens": 109
+          },
+          "completion_tokens": 173,
+          "total_tokens": 287
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: star",
+      "ms": 1504,
+      "response": {
+        "id": "chatcmpl-ZWDIDO4SW4KEBH2VFFUUN3A3ZC",
+        "object": "chat.completion",
+        "created": 1797546019,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 108
+          },
+          "completion_tokens": 136,
+          "total_tokens": 249
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M30.0 20.0h40.0v50.0h-40.0Z",
+      "M30.0 20.0 70.0 20.0 50.0 10.0Z",
+      "M42.0 50.0h16.0v20.0h-16.0Z",
+      "M35.0 35.0h10.0v10.0h-10.0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: house",
+      "ms": 1945,
+      "response": {
+        "id": "chatcmpl-CVDM2LLFYN6TN2BZ5G2E53RABC",
+        "object": "chat.completion",
+        "created": 1797546021,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- House Body (Rectangle) -->\n  <rect x=\"30\" y=\"20\" width=\"40\" height=\"50\" rx=\"5\"/>\n  <!-- Roof (Triangle/Polygon) -->\n  <polygon points=\"30,20 70,20 50,10\" />\n  <!-- Door (Small Rectangle) -->\n  <rect x=\"42\" y=\"50\" width=\"16\" height=\"20\"/>\n  <!-- Window (Small Square/Rectangle) -->\n  <rect x=\"35\" y=\"35\" width=\"10\" height=\"10\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 107
+          },
+          "completion_tokens": 196,
+          "total_tokens": 309
+        }
+      }
+    }
+  },
+  "play": {
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "56a69d364aab52296134a8ca7ff46a59e5f39f61920fbf474c608f8eed5da63f",
+      "image_hash": "c6d82ba5ad4c3493d387ae4cf7b55046a88c708ab8e93337426b1d4b83844954",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 781,
+      "response": {
+        "id": "chatcmpl-34F2U6ME7VU6WKTUUMJENG2M4N",
+        "object": "chat.completion",
+        "created": 1797546041,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_8lzkbbl9",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"smiley face\",\"B\":\"star\",\"C\":\"house\",\"heard\":\"make me the smiley face catch three stars and dodge the house\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 571,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 638
+        }
+      }
+    },
+    "game": {
+      "A": "smiley face",
+      "B": "star",
+      "C": "house",
+      "heard": "make me the smiley face catch three stars and dodge the house",
+      "player": "A",
+      "target": "B",
+      "threat": "C",
+      "win": 3
+    }
+  }
+}

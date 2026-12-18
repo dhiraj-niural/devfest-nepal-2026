@@ -1,0 +1,1 @@
+"""Sketch Arcade workshop demo."""

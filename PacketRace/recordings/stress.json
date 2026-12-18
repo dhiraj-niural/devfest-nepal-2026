@@ -1,0 +1,225 @@
+[
+  {
+    "words": "Only Park is available.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River",
+          "Hill"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 144,
+    "output": 24
+  },
+  {
+    "words": "Every path is down.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River",
+          "Hill",
+          "Park"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 144,
+    "output": 28
+  },
+  {
+    "words": "Hill and Park are open. River is down.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 149,
+    "output": 20
+  },
+  {
+    "words": "Hill is down. Sorry, I meant Park. Hill is open.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Park"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 153,
+    "output": 20
+  },
+  {
+    "words": "All routes except River are closed.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Hill",
+          "Park"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 146,
+    "output": 24
+  },
+  {
+    "words": "River is open. Hill and Park are offline.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Hill",
+          "Park"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 149,
+    "output": 24
+  },
+  {
+    "words": "No routes are closed.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [],
+        "unclear": false
+      }
+    },
+    "input": 144,
+    "output": 17
+  },
+  {
+    "words": "Hill isn't down anymore. Everything is open.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [],
+        "unclear": false
+      }
+    },
+    "input": 150,
+    "output": 17
+  },
+  {
+    "words": "Sky is offline.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Sky"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 143,
+    "output": 20
+  },
+  {
+    "words": "Hill might be down. We don't know yet.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Hill"
+        ],
+        "unclear": true
+      }
+    },
+    "input": 151,
+    "output": 20
+  },
+  {
+    "words": "Can you check if Hill is offline?",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "Hill"
+        ],
+        "unclear": true
+      }
+    },
+    "input": 147,
+    "output": 20
+  },
+  {
+    "words": "The meeting starts at three.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River",
+          "Hill",
+          "Park"
+        ],
+        "unclear": true
+      }
+    },
+    "input": 145,
+    "output": 28
+  },
+  {
+    "words": "It was closed yesterday.",
+    "error": "Gemma did not propose the expected tool. Try a clearer input."
+  },
+  {
+    "words": "River is taking twenty milliseconds now.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River"
+        ],
+        "unclear": false
+      }
+    },
+    "input": 146,
+    "output": 20
+  },
+  {
+    "words": "I can't hear which route went down.",
+    "call": {
+      "index": 0,
+      "name": "set_closures",
+      "arguments": {
+        "offline": [
+          "River",
+          "Hill",
+          "Park"
+        ],
+        "unclear": true
+      }
+    },
+    "input": 149,
+    "output": 28
+  },
+  {
+    "words": "Close whichever one is slowest.",
+    "error": "Gemma did not propose the expected tool. Try a clearer input."
+  }
+]

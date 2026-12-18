@@ -1,0 +1,203 @@
+{
+  "idea": "म एउटा हाँस्ने अनुहार हुँ। तारा समात्छु र घरबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+  "plan": {
+    "names": {
+      "A": "A happy face",
+      "B": "Star",
+      "C": "House"
+    },
+    "title": "Laugh and Leap",
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Turn the user's idea into a tiny original arcade game. Call invent_cast once.\nA is the player. B is something A wants to catch. C is something A should dodge.\nInvent three different, easy-to-draw subjects that tell a little story. If the user suggests subjects, use them. If asked for characters, ALL THREE must be living characters with personalities. Give each a specific animal or creature and a job. Treat references as inspiration for original designs only. Avoid existing characters, logos and public figures.\nFor each card give a concrete visual description in 3 to 10 words, starting with the subject. Give each a different silhouette, using simple shapes and expressive faces. No card letters in the descriptions.\ntitle is a playful two to four word game title.\nIdea: म एउटा हाँस्ने अनुहार हुँ। तारा समात्छु र घरबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+      "ms": 345,
+      "response": {
+        "id": "chatcmpl-C7WN5XSC6EW7IJYL7SSNY4SEY2",
+        "object": "chat.completion",
+        "created": 1797567402,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ay6zvhlt",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "invent_cast",
+                    "arguments": "{\"A\":\"A happy face\",\"B\":\"Star\",\"C\":\"House\",\"title\":\"Laugh and Leap\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 293,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 37,
+          "total_tokens": 330
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M20.0 40.0a30.0 30.0 0 1 0 60.0 0a30.0 30.0 0 1 0 -60.0 0Z",
+      "M32.0 35.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M62.0 35.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M 40 65 Q 50 75, 60 65"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A happy face",
+      "ms": 1228,
+      "response": {
+        "id": "chatcmpl-BRFVLAL27QWDJGC4V3JPJF6DZA",
+        "object": "chat.completion",
+        "created": 1797567403,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Head (Circle) -->\n  <circle cx=\"50\" cy=\"40\" r=\"30\" />\n\n  <!-- Eyes (Small circles) -->\n  <circle cx=\"35\" cy=\"35\" r=\"3\" />\n  <circle cx=\"65\" cy=\"35\" r=\"3\" />\n\n  <!-- Mouth (Arc/Curve - using a path for a simple smile) -->\n  <path d=\"M 40 65 Q 50 75, 60 65\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 115,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 178,
+          "total_tokens": 293
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Star",
+      "ms": 979,
+      "response": {
+        "id": "chatcmpl-Z7WHFAH7ASNUHQL5UUPP26T2XM",
+        "object": "chat.completion",
+        "created": 1797567405,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 108
+          },
+          "completion_tokens": 136,
+          "total_tokens": 249
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M30.0 20.0h40.0v50.0h-40.0Z",
+      "M30.0 20.0 70.0 20.0 50.0 10.0Z",
+      "M42.0 50.0h16.0v20.0h-16.0Z",
+      "M35.0 35.0h10.0v10.0h-10.0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: House",
+      "ms": 1456,
+      "response": {
+        "id": "chatcmpl-2EZA3NLRBZ7PRAPS3WXFWM2OIL",
+        "object": "chat.completion",
+        "created": 1797567408,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- House Body (Rectangle) -->\n  <rect x=\"30\" y=\"20\" width=\"40\" height=\"50\" rx=\"5\"/>\n  <!-- Roof (Triangle/Polygon) -->\n  <polygon points=\"30,20 70,20 50,10\" />\n  <!-- Door (Small Rectangle) -->\n  <rect x=\"42\" y=\"50\" width=\"16\" height=\"20\"/>\n  <!-- Window (Small Square/Rectangle) -->\n  <rect x=\"35\" y=\"35\" width=\"10\" height=\"10\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 107
+          },
+          "completion_tokens": 196,
+          "total_tokens": 309
+        }
+      }
+    }
+  },
+  "read": {
+    "model": "gemma4:e2b-it-q4_K_M",
+    "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "image_hash": "f48b96b417ac39bad90f7c3e02d51744c1259e54da02091c094f14234a105508",
+    "prompt": "Name the three drawings from left to right. Give just three short names separated by commas.",
+    "ms": 362,
+    "response": {
+      "id": "chatcmpl-3TBVT4UZAYE6ASZ4R7EFFIYEZB",
+      "object": "chat.completion",
+      "created": 1797567440,
+      "model": "gemma4:e2b-it-q4_K_M",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Face, Star, House"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 6,
+        "total_tokens": 180
+      }
+    }
+  }
+}

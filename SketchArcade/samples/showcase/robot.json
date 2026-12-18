@@ -1,0 +1,207 @@
+{
+  "idea": "म एउटा रोबोट हुँ। तारा समात्छु र घडीबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+  "plan": {
+    "names": {
+      "A": "Robot",
+      "B": "Star",
+      "C": "Clock"
+    },
+    "title": "Robot Dash Run",
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Turn the user's idea into a tiny original arcade game. Call invent_cast once.\nA is the player. B is something A wants to catch. C is something A should dodge.\nInvent three different, easy-to-draw subjects that tell a little story. If the user suggests subjects, use them. If asked for characters, ALL THREE must be living characters with personalities. Give each a specific animal or creature and a job. Treat references as inspiration for original designs only. Avoid existing characters, logos and public figures.\nFor each card give a concrete visual description in 3 to 10 words, starting with the subject. Give each a different silhouette, using simple shapes and expressive faces. No card letters in the descriptions.\ntitle is a playful two to four word game title.\nIdea: म एउटा रोबोट हुँ। तारा समात्छु र घडीबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+      "ms": 251,
+      "response": {
+        "id": "chatcmpl-RVBMI2NAQ2GBPFWFJ7KOMVNZL2",
+        "object": "chat.completion",
+        "created": 1797567392,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_sd6nt79o",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "invent_cast",
+                    "arguments": "{\"A\":\"Robot\",\"B\":\"Star\",\"C\":\"Clock\",\"title\":\"Robot Dash Run\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 292,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 35,
+          "total_tokens": 327
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M25.0 25.0h50.0v50.0h-50.0Z",
+      "M40.0 30.0a10.0 10.0 0 1 0 20.0 0a10.0 10.0 0 1 0 -20.0 0Z",
+      "M35.0 50.0 65.0 50.0",
+      "M25.0 50.0L15.0 75.0",
+      "M11.0 75.0a4.0 4.0 0 1 0 8.0 0a4.0 4.0 0 1 0 -8.0 0Z",
+      "M75.0 50.0L85.0 75.0",
+      "M81.0 75.0a4.0 4.0 0 1 0 8.0 0a4.0 4.0 0 1 0 -8.0 0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Robot",
+      "ms": 2606,
+      "response": {
+        "id": "chatcmpl-PSDRBXN6O5RF73HQX2NY6X6LNU",
+        "object": "chat.completion",
+        "created": 1797567395,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Main Body (Rectangle) -->\n  <rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" rx=\"5\" ry=\"5\"/>\n\n  <!-- Head/Sensor (Circle) -->\n  <circle cx=\"50\" cy=\"30\" r=\"10\"/>\n\n  <!-- Torso Detail (Line/Polygon) -->\n  <polyline points=\"35,50 65,50\" stroke=\"black\" stroke-width=\"2\"/>\n\n  <!-- Arm (Line) -->\n  <line x1=\"25\" y1=\"50\" x2=\"15\" y2=\"75\" stroke=\"black\" stroke-width=\"3\"/>\n\n  <!-- Arm Detail (Small Circle) -->\n  <circle cx=\"15\" cy=\"75\" r=\"4\"/>\n\n  <!-- Leg (Line) -->\n  <line x1=\"75\" y1=\"50\" x2=\"85\" y2=\"75\" stroke=\"black\" stroke-width=\"3\"/>\n\n  <!-- Leg Detail (Small Circle) -->\n  <circle cx=\"85\" cy=\"75\" r=\"4\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 314,
+          "total_tokens": 427
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Star",
+      "ms": 974,
+      "response": {
+        "id": "chatcmpl-26HG5MHSW7PEHXL7F5LJL7LA6T",
+        "object": "chat.completion",
+        "created": 1797567397,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M50 5 L61 35 L95 35 L68 55 L85 95 L50 75 L15 95 L22 55 L5 35 L39 35 Z\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 108
+          },
+          "completion_tokens": 136,
+          "total_tokens": 249
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M5.0 50.0a45.0 45.0 0 1 0 90.0 0a45.0 45.0 0 1 0 -90.0 0Z",
+      "M47.0 50.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M50.0 50.0L50.0 25.0",
+      "M50.0 50.0L50.0 75.0",
+      "M50.0 50.0L50.0 50.0"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: Clock",
+      "ms": 1620,
+      "response": {
+        "id": "chatcmpl-DA2CK2NWGVZGRZCWDF5EJ5HWNQ",
+        "object": "chat.completion",
+        "created": 1797567400,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Outer circle for the clock face -->\n  <circle cx=\"50\" cy=\"50\" r=\"45\" />\n  <!-- Center point -->\n  <circle cx=\"50\" cy=\"50\" r=\"3\" />\n  <!-- Hour hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"25\" />\n  <!-- Minute hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"75\" />\n  <!-- Second hand (simplified) -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"1\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 113,
+          "prompt_tokens_details": {
+            "cached_tokens": 107
+          },
+          "completion_tokens": 231,
+          "total_tokens": 344
+        }
+      }
+    }
+  },
+  "read": {
+    "model": "gemma4:e2b-it-q4_K_M",
+    "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "image_hash": "ecf6180d4821311fea888656e61f444cffe424420badea3fbb6a5bd7abc6333c",
+    "prompt": "Name the three drawings from left to right. Give just three short names separated by commas.",
+    "ms": 263,
+    "response": {
+      "id": "chatcmpl-55DIC6GBI3SHS5XVEP6KVNC43P",
+      "object": "chat.completion",
+      "created": 1797567439,
+      "model": "gemma4:e2b-it-q4_K_M",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Bag, Star, Dial"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 6,
+        "total_tokens": 180
+      }
+    }
+  }
+}

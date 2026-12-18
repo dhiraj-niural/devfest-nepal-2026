@@ -1,0 +1,10 @@
+[
+ ["Good news. All three paths are available. Nothing is closed.", []],
+ ["River is out of service. The other two routes are open.", ["River"]],
+ ["Avoid Hill for now. River and Park are both running.", ["Hill"]],
+ ["Park is offline today. Everything else is available.", ["Park"]],
+ ["Only Park is still working. The other routes have gone down.", ["River","Hill"]],
+ ["River and Park are down. Hill is open.", ["River","Park"]],
+ ["Hill is offline and so is Park. You can use River.", ["Hill","Park"]],
+ ["The whole network is down. None of the routes are available.", ["River","Hill","Park"]]
+]

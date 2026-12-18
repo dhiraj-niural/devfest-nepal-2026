@@ -1,0 +1,197 @@
+{
+  "idea": "म एउटा त्रिकोण हुँ। वृत्त समात्छु र वर्गबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+  "plan": {
+    "names": {
+      "A": "A triangle",
+      "B": "A circle",
+      "C": "A square"
+    },
+    "title": "Shape Dash",
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Turn the user's idea into a tiny original arcade game. Call invent_cast once.\nA is the player. B is something A wants to catch. C is something A should dodge.\nInvent three different, easy-to-draw subjects that tell a little story. If the user suggests subjects, use them. If asked for characters, ALL THREE must be living characters with personalities. Give each a specific animal or creature and a job. Treat references as inspiration for original designs only. Avoid existing characters, logos and public figures.\nFor each card give a concrete visual description in 3 to 10 words, starting with the subject. Give each a different silhouette, using simple shapes and expressive faces. No card letters in the descriptions.\ntitle is a playful two to four word game title.\nIdea: म एउटा त्रिकोण हुँ। वृत्त समात्छु र वर्गबाट भाग्छु। प्रत्येक नाम अंग्रेजीमा एक शब्दमा लेख।",
+      "ms": 282,
+      "response": {
+        "id": "chatcmpl-XX2OZMZWTD6Z6LLGAKGTJU3L3W",
+        "object": "chat.completion",
+        "created": 1797567386,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_5r1hy2c0",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "invent_cast",
+                    "arguments": "{\"A\":\"A triangle\",\"B\":\"A circle\",\"C\":\"A square\",\"title\":\"Shape Dash\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 290,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 37,
+          "total_tokens": 327
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M 50 5 L 95 95 L 5 95 Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A triangle",
+      "ms": 859,
+      "response": {
+        "id": "chatcmpl-KL33BBBYLH4GMUVP6M764RR47X",
+        "object": "chat.completion",
+        "created": 1797567387,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M 50 5 L 95 95 L 5 95 Z\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 114,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 84,
+          "total_tokens": 198
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M10.0 50.0a40.0 40.0 0 1 0 80.0 0a40.0 40.0 0 1 0 -80.0 0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A circle",
+      "ms": 500,
+      "response": {
+        "id": "chatcmpl-4AXV5PNOTK7ZBDVYTCRII3IZ3K",
+        "object": "chat.completion",
+        "created": 1797567388,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 114,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 89,
+          "total_tokens": 203
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M25.0 25.0h50.0v50.0h-50.0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A square",
+      "ms": 466,
+      "response": {
+        "id": "chatcmpl-JYH3UACAJIXLUM7OK6PFJZU7LX",
+        "object": "chat.completion",
+        "created": 1797567390,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 114,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 81,
+          "total_tokens": 195
+        }
+      }
+    }
+  },
+  "read": {
+    "model": "gemma4:e2b-it-q4_K_M",
+    "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "image_hash": "21a1bc0e4f89c50c07d4e8f1a9b8314c9e16f831c727d09a31da730f0cdd6d61",
+    "prompt": "Name the three drawings from left to right. Give just three short names separated by commas.",
+    "ms": 87,
+    "response": {
+      "id": "chatcmpl-UNMKPQUNMYO44P4CGMGH2L75FP",
+      "object": "chat.completion",
+      "created": 1797567439,
+      "model": "gemma4:e2b-it-q4_K_M",
+      "system_fingerprint": "fp_ollama",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Triangle, Circle, Square"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 174,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        },
+        "completion_tokens": 6,
+        "total_tokens": 180
+      }
+    }
+  }
+}

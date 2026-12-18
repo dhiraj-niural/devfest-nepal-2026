@@ -1,0 +1,185 @@
+{
+  "plan": {
+    "names": {
+      "A": "A clumsy octopus chef",
+      "B": "A shimmering jellyfish",
+      "C": "A grumpy crab waiter"
+    },
+    "title": "Diner Dive Dash",
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "27cce880a3119ff64ba8b8bf6bc1820c840b7c4976a80e0871b5903f49e5e7b1",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Turn the user's idea into a tiny original arcade game. Call invent_cast once.\nA is the player. B is something A wants to catch. C is something A should dodge.\nInvent three different, easy-to-draw subjects that tell a little story. If the user suggests subjects, use them. If asked for characters, ALL THREE must be living characters with personalities. Give each a specific animal or creature and a job. Treat references as inspiration for original designs only. Avoid existing characters, logos and public figures.\nFor each card give a concrete visual description in 3 to 10 words, starting with the subject. Give each a different silhouette, using simple shapes and expressive faces. No card letters in the descriptions.\ntitle is a playful two to four word game title.",
+      "ms": 802,
+      "response": {
+        "id": "chatcmpl-GOW2MQJWCLZA3KPGSEVQKLNMD6",
+        "object": "chat.completion",
+        "created": 1797546574,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_zv8gnshp",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "invent_cast",
+                    "arguments": "{\"A\":\"A clumsy octopus chef\",\"B\":\"A shimmering jellyfish\",\"C\":\"A grumpy crab waiter\",\"title\":\"Diner Dive Dash\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 367,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 44,
+          "total_tokens": 411
+        }
+      }
+    }
+  },
+  "A": {
+    "paths": [
+      "M15.0 50.0a35.0 35.0 0 1 0 70.0 0a35.0 35.0 0 1 0 -70.0 0Z",
+      "M 50 15 Q 75 30, 65 50",
+      "M 50 85 Q 25 70, 35 50",
+      "M 50 50 L 70 65 Q 80 80, 60 90",
+      "M 50 50 L 30 65 Q 20 80, 40 90",
+      "M40.0 35.0a10.0 10.0 0 1 0 20.0 0a10.0 10.0 0 1 0 -20.0 0Z",
+      "M45.0 45.0h10.0v10.0h-10.0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A clumsy octopus chef",
+      "ms": 3773,
+      "response": {
+        "id": "chatcmpl-34C5KNMWVMXQSECHOLPAYS3GYX",
+        "object": "chat.completion",
+        "created": 1797546582,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Octopus Body (Simplified blob/circle) -->\n  <circle cx=\"50\" cy=\"50\" r=\"35\"/>\n\n  <!-- Tentacle 1 (Curved line) -->\n  <path d=\"M 50 15 Q 75 30, 65 50\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n\n  <!-- Tentacle 2 (Curved line) -->\n  <path d=\"M 50 85 Q 25 70, 35 50\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n\n  <!-- Tentacle 3 (Curved line) -->\n  <path d=\"M 50 50 L 70 65 Q 80 80, 60 90\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n\n  <!-- Tentacle 4 (Curved line) -->\n  <path d=\"M 50 50 L 30 65 Q 20 80, 40 90\" stroke=\"black\" stroke-width=\"3\" fill=\"none\"/>\n\n  <!-- Head/Chef Hat (Small circle on top) -->\n  <circle cx=\"50\" cy=\"35\" r=\"10\"/>\n\n  <!-- Clumsy detail (A small, messy shape suggesting a pot or whisk) -->\n  <rect x=\"45\" y=\"45\" width=\"10\" height=\"10\" rx=\"2\"/>\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 116,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 402,
+          "total_tokens": 518
+        }
+      }
+    }
+  },
+  "B": {
+    "paths": [
+      "M15.0 50.0a35.0 25.0 0 1 0 70.0 0a35.0 25.0 0 1 0 -70.0 0Z",
+      "M50.0 20.0 20.0 40.0 50.0 60.0 80.0 40.0",
+      "M50.0 80.0 20.0 60.0 50.0 40.0 80.0 60.0",
+      "M50.0 50.0 10.0 70.0 50.0 90.0 90.0 70.0",
+      "M50.0 50.0 80.0 30.0 50.0 10.0 20.0 30.0",
+      "M32.0 40.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M63.0 55.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0Z",
+      "M49.0 50.0a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0Z"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A shimmering jellyfish",
+      "ms": 3459,
+      "response": {
+        "id": "chatcmpl-27MELQ2LX465WQKA3MNH5Z3J2L",
+        "object": "chat.completion",
+        "created": 1797546585,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Jellyfish Body (Bell shape using an ellipse/path) -->\n  <ellipse cx=\"50\" cy=\"50\" rx=\"35\" ry=\"25\" />\n\n  <!-- Tentacles (Simple lines/polylines) -->\n  <!-- Tentacle 1 -->\n  <polyline points=\"50,20 20,40 50,60 80,40\" />\n  <!-- Tentacle 2 -->\n  <polyline points=\"50,80 20,60 50,40 80,60\" />\n  <!-- Tentacle 3 -->\n  <polyline points=\"50,50 10,70 50,90 90,70\" />\n  <!-- Tentacle 4 -->\n  <polyline points=\"50,50 80,30 50,10 20,30\" />\n\n  <!-- Shimmer/Detail (Small circles for texture/jelly effect) -->\n  <circle cx=\"35\" cy=\"40\" r=\"3\" />\n  <circle cx=\"65\" cy=\"55\" r=\"2\" />\n  <circle cx=\"50\" cy=\"50\" r=\"1\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 115,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 342,
+          "total_tokens": 457
+        }
+      }
+    }
+  },
+  "C": {
+    "paths": [
+      "M15.0 50.0a35.0 25.0 0 1 0 70.0 0a35.0 25.0 0 1 0 -70.0 0Z",
+      "M35.0 35.0a15.0 15.0 0 1 0 30.0 0a15.0 15.0 0 1 0 -30.0 0Z",
+      "M37.0 30.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M57.0 30.0a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z",
+      "M 35 50 L 25 65 L 40 65 Z",
+      "M 65 50 L 75 65 L 60 65 Z",
+      "M35.0 75.0L30.0 90.0",
+      "M65.0 75.0L70.0 90.0",
+      "M50.0 25.0L50.0 10.0"
+    ],
+    "trace": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt": "Draw a simple recognizable black line icon of the following object as inline SVG. White background. Use viewBox=\"0 0 100 100\", stroke=\"black\" stroke-width=\"3\" fill=\"none\". Use only basic shapes (circle, ellipse, rect, polygon, polyline, line and path). Draw large centered with a small margin. Include defining details. No words, no groups, no transforms. Output only the SVG (under 350 tokens).\nObject: A grumpy crab waiter",
+      "ms": 3888,
+      "response": {
+        "id": "chatcmpl-APQWGPYUAQ6OCLPIECPCKBDU7X",
+        "object": "chat.completion",
+        "created": 1797546589,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```svg\n<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Body (Oval/Ellipse) -->\n  <ellipse cx=\"50\" cy=\"50\" rx=\"35\" ry=\"25\" />\n\n  <!-- Head (Circle) -->\n  <circle cx=\"50\" cy=\"35\" r=\"15\" />\n\n  <!-- Eyes (Small circles) -->\n  <circle cx=\"40\" cy=\"30\" r=\"3\" />\n  <circle cx=\"60\" cy=\"30\" r=\"3\" />\n\n  <!-- Claws/Pincers (Simple polygons/lines) -->\n  <!-- Left Claw -->\n  <path d=\"M 35 50 L 25 65 L 40 65 Z\" />\n  <!-- Right Claw -->\n  <path d=\"M 65 50 L 75 65 L 60 65 Z\" />\n\n  <!-- Legs (Simple lines/rects) -->\n  <!-- Left Leg -->\n  <line x1=\"35\" y1=\"75\" x2=\"30\" y2=\"90\" />\n  <!-- Right Leg -->\n  <line x1=\"65\" y1=\"75\" x2=\"70\" y2=\"90\" />\n\n  <!-- Antennae/Spines (Small lines) -->\n  <line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"10\" stroke-width=\"2\" />\n</svg>\n```"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 116,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 384,
+          "total_tokens": 500
+        }
+      }
+    }
+  }
+}

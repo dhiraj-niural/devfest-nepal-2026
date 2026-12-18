@@ -1,0 +1,14 @@
+[
+  {
+    "code": "def choose(routes, offline, prediction):\n    return prediction",
+    "result": "PASS 1 River expected River\nFAIL 2 River expected Hill\nPASS 3 Park expected Park\nFAIL 4 River expected None\nFAIL 5 River expected Park\n2 of 5 passed\n"
+  },
+  {
+    "code": "def choose(routes, offline, prediction):\n    available = [r for r in routes\n                 if r['name'] not in offline]\n    if not available:\n        return prediction\n    def delay(row):\n        return row['left_ms'] + row['right_ms']\n    first = min(available, key=delay)\n    return first['name']",
+    "result": "PASS 1 River expected River\nPASS 2 Hill expected Hill\nPASS 3 Park expected Park\nFAIL 4 River expected None\nPASS 5 Park expected Park\n4 of 5 passed\n"
+  },
+  {
+    "code": "def choose(routes, offline, prediction):\n    available = [r for r in routes\n                 if r['name'] not in offline]\n    if not available:\n        return 'None'\n    def delay(row):\n        return row['left_ms'] + row['right_ms']\n    first = min(available, key=delay)\n    return first['name']",
+    "result": "PASS 1 River expected River\nPASS 2 Hill expected Hill\nPASS 3 Park expected Park\nPASS 4 None expected None\nPASS 5 Park expected Park\n5 of 5 passed\n"
+  }
+]

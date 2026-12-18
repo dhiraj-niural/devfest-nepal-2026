@@ -1,0 +1,856 @@
+{
+  "E2B": {
+    "guided": [
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1070,
+        "response": {
+          "id": "chatcmpl-6G22VKRDQXGHOPX4NOBH3LHB6D",
+          "object": "chat.completion",
+          "created": 1797540061,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Quote: \"Quick update from the network team, the hill route is offline. Which route will get the packet to the server first?\"\nRiver: 8 ms + 4 ms = 12 ms\nHill: Offline\nPark: 7 ms + 9 ms = 16 ms\nWinner: River"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 519,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 66,
+            "total_tokens": 585
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1165,
+        "response": {
+          "id": "chatcmpl-V2SUMMSYD6ZKC6XC5IQRW7TIE3",
+          "object": "chat.completion",
+          "created": 1797540060,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Quote: All routes are open again, which route is the fastest now?\nRiver: 8 ms to 4 ms, total 12 ms\nHill: 3 ms to 6 ms, total 9 ms\nPark: 7 ms to 9 ms, total 16 ms\nWinner: Hill"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 444,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 67,
+            "total_tokens": 511
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1171,
+        "response": {
+          "id": "chatcmpl-CCJEWNXIFXRCSYMIUEAXGASWOR",
+          "object": "chat.completion",
+          "created": 1797540062,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Quote what the person says in the audio: \"Two routes are offline today. River and Hill are both down. Can we still reach the server?\"\nRiver: 8 ms, 4 ms\nHill: 3 ms, 6 ms\nPark: 7 ms, 9 ms\nClosed: River, Hill\nWinner: Park"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 494,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 71,
+            "total_tokens": 565
+          }
+        }
+      }
+    ],
+    "full": [
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 1081,
+        "response": {
+          "id": "chatcmpl-CLM76G2XHJ2ABFV2LAQSLJIITV",
+          "object": "chat.completion",
+          "created": 1797540038,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Quick update from the network team, the hill route is offline. Which route will get the packet to the server first? River has an 8 ms delay, and the park has a 7 ms delay. The fastest open route is the park.\n"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 484,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 52,
+            "total_tokens": 536
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 879,
+        "response": {
+          "id": "chatcmpl-7RDUMUSYOCKABYCLFZGFULGF6J",
+          "object": "chat.completion",
+          "created": 1797540037,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "All routes are open again. Which route is the fastest now? River is 12 ms, Hill is 9 ms, and Park is 16 ms. The fastest open route is Hill."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 409,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 42,
+            "total_tokens": 451
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 646,
+        "response": {
+          "id": "chatcmpl-TFKZYDYAADGINNMDOAW6MREDWU",
+          "object": "chat.completion",
+          "created": 1797540039,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Two routes are offline today. River and Hill are both down. Can we still reach the server?"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 459,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 21,
+            "total_tokens": 480
+          }
+        }
+      }
+    ],
+    "short": [
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 852,
+        "response": {
+          "id": "chatcmpl-7Y6EZF3GNMGU2K7C7EDT2V3LDK",
+          "object": "chat.completion",
+          "created": 1797540041,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The offline route is the Hill route, and the fastest open route is the River route with a total delay of 12 ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 487,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 28,
+            "total_tokens": 515
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 820,
+        "response": {
+          "id": "chatcmpl-JFU66DJVCLDJMEMF33D6GX3WFH",
+          "object": "chat.completion",
+          "created": 1797540040,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The offline routes are River and Hill, and the fastest open route is the Park route with a total delay of 16 ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 412,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 28,
+            "total_tokens": 440
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 781,
+        "response": {
+          "id": "chatcmpl-3HSFDUBZNZDSEBCLSUUNVXJDC6",
+          "object": "chat.completion",
+          "created": 1797540042,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The offline routes are River and Hill, and the fastest open route is Park with a total delay of 16 ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 462,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 26,
+            "total_tokens": 488
+          }
+        }
+      }
+    ],
+    "tool": [
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 1597,
+        "response": {
+          "id": "chatcmpl-3MPBB6JOTBWJWX5T52XNQT7PVA",
+          "object": "chat.completion",
+          "created": 1797540023,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_sw2r3p7y",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"offline\":[\"Hill\"],\"routes\":[{\"left_ms\":8,\"name\":\"River\",\"right_ms\":4,\"total_ms\":12},{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}],\"transcript\":\"Quick update from the network team, the hill route is offline. Which route will get the packet to the server first?\",\"fastest\":\"River\"}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 680,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 104,
+            "total_tokens": 784
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 3149,
+        "response": {
+          "id": "chatcmpl-ZWV633AIQ3OZ5GMZHQDFP764ES",
+          "object": "chat.completion",
+          "created": 1797540022,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_5z171gu5",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"fastest\":\"River\",\"offline\":[\"Hill\",\"Park\"],\"routes\":[{\"left_ms\":8,\"name\":\"River\",\"right_ms\":4,\"total_ms\":12},{\"left_ms\":3,\"name\":\"Hill\",\"right_ms\":6,\"total_ms\":9},{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}]}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 605,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 103,
+            "total_tokens": 708
+          }
+        }
+      },
+      {
+        "model": "gemma4:e2b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 1456,
+        "response": {
+          "id": "chatcmpl-N3PX6DTJERHPGB6KPYFNHUGIS7",
+          "object": "chat.completion",
+          "created": 1797540025,
+          "model": "gemma4:e2b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_16afdiz9",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"offline\":[\"River\",\"Hill\"],\"routes\":[{\"left_ms\":8,\"name\":\"River\",\"right_ms\":4,\"total_ms\":12},{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}],\"transcript\":\"Two routes are offline today. River and Hill are both down. Can we still reach the server?\",\"fastest\":\"Park\"}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 655,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 104,
+            "total_tokens": 759
+          }
+        }
+      }
+    ]
+  },
+  "E4B": {
+    "guided": [
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1374,
+        "response": {
+          "id": "chatcmpl-23YDKTQQLOCYEFFNNUBZHD6ZUU",
+          "object": "chat.completion",
+          "created": 1797540065,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Hill\nRiver 8ms 4ms\nPark 7ms 9ms\nClosed: Hill\nWinner: River"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 519,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 26,
+            "total_tokens": 545
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1268,
+        "response": {
+          "id": "chatcmpl-VCCJSD4HVXTTAYQZBINZ6ESSXS",
+          "object": "chat.completion",
+          "created": 1797540064,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "River 8ms 4ms\nHill 3ms 6ms\nPark 7ms 9ms\nNone\nRiver"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 444,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 28,
+            "total_tokens": 472
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Return exactly four lines.\nWords: quote what the person says in the audio, word for word.\nBoard: copy all three names and add both delays on each row, even closed rows.\nClosed: list only routes explicitly unavailable according to the voice, or none if all are open.\nWinner: smallest total among open routes.",
+        "ms": 1418,
+        "response": {
+          "id": "chatcmpl-N2VKVSTXDHMMNC3IDAFP6QQ72S",
+          "object": "chat.completion",
+          "created": 1797540066,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "River 8 ms 4 ms\nHill 3 ms 6 ms\nPark 7 ms 9 ms\nClosed: River, Hill\nWinner: Park"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 494,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 34,
+            "total_tokens": 528
+          }
+        }
+      }
+    ],
+    "full": [
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 1618,
+        "response": {
+          "id": "chatcmpl-OW2XB6O7NPDG3L5I3EDNAH5CJB",
+          "object": "chat.completion",
+          "created": 1797540045,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Here's the transcription:\n\n**River:** 8 ms, 4 ms\n**Hill:** 3 ms, 6 ms (Offline)\n**Park:** 7 ms, 9 ms\n\nThe fastest open route is River."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 484,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 51,
+            "total_tokens": 535
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 1363,
+        "response": {
+          "id": "chatcmpl-YMJNXHK2KUMD2LQYMLZTULP3H7",
+          "object": "chat.completion",
+          "created": 1797540043,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "River: 8ms, 4ms. Hill: 3ms, 6ms. Park: 7ms, 9ms. The fastest open route is Hill."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 409,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 38,
+            "total_tokens": 447
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Transcribe the English voice note verbatim. Read each route name and both delays from the whiteboard. Exclude offline routes. Add each pair and name the fastest open route.",
+        "ms": 1303,
+        "response": {
+          "id": "chatcmpl-JN2VGK3HAZ6LOQJGWCH677CLHR",
+          "object": "chat.completion",
+          "created": 1797540046,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "Certainly. The available route is Park, with a total delay of 16ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 459,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 19,
+            "total_tokens": 478
+          }
+        }
+      }
+    ],
+    "short": [
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 1310,
+        "response": {
+          "id": "chatcmpl-UVWUEQ6YHRCYPBYUQ6YI6JEVGL",
+          "object": "chat.completion",
+          "created": 1797540048,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The Hill route is offline, and the River route will get the packet to the server first with a total delay of 12ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 487,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 29,
+            "total_tokens": 516
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 1240,
+        "response": {
+          "id": "chatcmpl-EQYGHHNFBOWFZDDTGVOBKCDKIS",
+          "object": "chat.completion",
+          "created": 1797540047,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The offline routes are Hill and Park, and the fastest open route is River with a total delay of 12ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 412,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 26,
+            "total_tokens": 438
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Use the voice note and the diagram. Name the offline routes, then give the fastest open route by total delay across both arrows. Do not transcribe the note. Answer in one sentence.",
+        "ms": 1268,
+        "response": {
+          "id": "chatcmpl-MSWCLLFE6Z4VCQHBWXQ7ZLSSZJ",
+          "object": "chat.completion",
+          "created": 1797540050,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The offline routes are River and Hill, and the fastest open route is Park with a total delay of 16ms."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 462,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 26,
+            "total_tokens": 488
+          }
+        }
+      }
+    ],
+    "tool": [
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "8944ac7ac2cd36e66cde7946016aed29863cb0cb991736ddf7c3e12696b27ced",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 2397,
+        "response": {
+          "id": "chatcmpl-HCLWVC2GIJJ4Z45CNMB2RG3CMC",
+          "object": "chat.completion",
+          "created": 1797540031,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_c8w63nst",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"fastest\":\"River\",\"offline\":[\"Hill\"],\"routes\":[{\"left_ms\":8,\"name\":\"River\",\"right_ms\":4,\"total_ms\":12},{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}],\"transcript\":\"Quick update from the network team, the Hill route is offline, which route will get the packet to the server first?\"}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 680,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 104,
+            "total_tokens": 784
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "91baddd47cf37a58be1537008ff6342d3c88999d5e8ddee991ff575b34eb31ad",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 4418,
+        "response": {
+          "id": "chatcmpl-2H6CVF2A2LTRKLHADKAX5PUB5T",
+          "object": "chat.completion",
+          "created": 1797540029,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_cicvarwg",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"fastest\":\"River\",\"offline\":[],\"routes\":[{\"left_ms\":8,\"name\":\"River\",\"right_ms\":4,\"total_ms\":12},{\"left_ms\":3,\"name\":\"Hill\",\"right_ms\":6,\"total_ms\":9},{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}],\"transcript\":\"River 8 ms, 4 ms. Hill 3 ms, 6 ms. Park 7 ms, 9 ms.\"}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 605,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 128,
+            "total_tokens": 733
+          }
+        }
+      },
+      {
+        "model": "gemma4:e4b-it-q4_K_M",
+        "audio_hash": "b05e0dcac32494009721795ff4e91da71e1d73c11076855c8881ba656dca121e",
+        "image_hash": "a7db3a5c358fc510e1155550bb0392277b333403c52e6b1569356fbe95c8bab0",
+        "prompt": "Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).",
+        "ms": 2561,
+        "response": {
+          "id": "chatcmpl-3ADJSQ3BOAIFUH5KF6Z7ZTVYJT",
+          "object": "chat.completion",
+          "created": 1797540034,
+          "model": "gemma4:e4b-it-q4_K_M",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "",
+                "tool_calls": [
+                  {
+                    "id": "call_1au223t7",
+                    "index": 0,
+                    "type": "function",
+                    "function": {
+                      "name": "report_race",
+                      "arguments": "{\"fastest\":\"Park\",\"offline\":[\"River\",\"Hill\"],\"routes\":[{\"left_ms\":7,\"name\":\"Park\",\"right_ms\":9,\"total_ms\":16}],\"transcript\":\"Listen to the English voice note and look at the network diagram. Transcribe the speech verbatim. For each row copy the name and the two arrow delays, then add both for its total. Exclude paths the speaker says are down. Call report_race with the fastest open path (None if all are closed).\"}"
+                    }
+                  }
+                ]
+              },
+              "finish_reason": "tool_calls"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 655,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 122,
+            "total_tokens": 777
+          }
+        }
+      }
+    ]
+  }
+}

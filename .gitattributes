@@ -1,0 +1,4 @@
+*.wav binary
+*.png binary
+*.ttf binary
+*.html text eol=lf

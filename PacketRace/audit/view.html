@@ -1,0 +1,120 @@
+<style>
+#proof{width:100vw;height:100dvh;max-width:100%;max-height:100%;border-radius:0;background:white;color:var(--ink);margin:0}
+#proof>div{padding:0}#proof .spread{position:static}
+#proof nav{height:62px;background:var(--purple);color:white;max-width:none}
+#proof nav b{font-size:14px;font-weight:400;letter-spacing:.03em}
+#proof .sheet{max-width:1430px;margin:auto;padding:clamp(20px,4vh,55px) 5vw 20px}
+#proof h2{font-size:clamp(31px,3.6vw,59px);line-height:1.1;letter-spacing:-.045em;margin:8px 0 16px}
+#proof p{font-size:clamp(17px,1.55vw,24px);line-height:1.45;margin:12px 0}
+#proof .proofgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:4vw;align-items:center}
+#proof .proofgrid img{width:100%;display:block;border-radius:12px}
+#proof .slip{font-size:clamp(19px,1.8vw,28px);line-height:1.35;font-weight:600;margin:10px 0 6px;color:var(--purple)}
+#proof audio{display:block;width:100%;height:36px;margin:12px 0}
+#proof .marks{display:flex;gap:7px;align-items:center;margin:8px 0 14px}
+#proof .marks b{flex:1;text-align:center;border-radius:6px;padding:11px 2px;font-size:clamp(15px,1.5vw,25px)}
+#proof .bad{color:#992640;background:#ffe9ed}
+#proof .ok{color:#086253;background:#dbf5ee}
+#proof .neutral{background:#eeedf5;color:var(--dim)}
+#proof .desc{color:var(--dim);font-size:clamp(14px,1.22vw,18px);line-height:1.45;margin:12px 0}
+#proof .part{font-weight:600;font-size:16px;margin:12px 0 4px}
+#proof footer{margin-top:20px;padding-top:16px;gap:14px;border-top:1px solid var(--line);border-bottom:0}
+#proof footer button{font-size:16px;white-space:nowrap}
+#proof #go{background:var(--purple);color:white}
+#proof .stats{display:flex;gap:3vw;margin:18px 0}
+#proof .stats strong{color:var(--purple);display:block;font-size:clamp(32px,3.7vw,55px);letter-spacing:-.05em}
+#proof .stats span{color:var(--dim);font-size:16px}
+#proof .track{height:32px;background:#efedf7;margin:6px 0 15px;border-radius:5px;overflow:hidden}
+#proof .track div{height:100%;background:var(--violet)}
+#proof .track .ok{background:#15786c}
+#proof .numbers{display:flex;gap:8px;margin:15px 0}
+#proof .numbers button{padding:8px 14px}
+#proof button[aria-pressed=true]{background:var(--purple);color:white}
+#proof .metric{font-size:clamp(16px,1.38vw,22px)}
+#proof table{border-collapse:collapse;width:100%;text-align:right;font-size:clamp(14px,1.24vw,20px);font-variant-numeric:tabular-nums}
+#proof th,#proof td{padding:9px 8px;border-bottom:1px solid var(--line)}
+#proof th{font-size:14px;color:var(--dim);font-weight:400}
+#proof th:first-child,#proof td:first-child{text-align:left}
+#proof .graph{width:100%;display:block}
+#proof .two{display:grid;grid-template-columns:1fr 1.45fr;gap:28px;align-items:center}
+#proof .rightedge{float:right;color:var(--purple)}
+@media(max-width:950px){#proof .proofgrid,#proof .two{grid-template-columns:1fr;gap:10px}#proof .proofgrid img,#proof .graph{max-width:490px;margin:auto}#proof footer{flex-wrap:wrap}#proof .stats{gap:16px}#proof nav b{font-size:11px}#proof .sheet{padding:17px}#proof .tablewrap{overflow-x:auto}#proof footer button{font-size:13px}#proof .marks b{font-size:13px}}
+@media(min-width:951px) and (max-height:775px){#proof .sheet{padding-top:18px}#proof h2{font-size:41px}#proof p{font-size:18px}#proof footer{margin-top:14px;padding-top:11px}#proof .desc{font-size:15px}#proof .proofgrid img{max-height:47vh;object-fit:contain}#proof .slip{font-size:22px}#proof .marks b{padding:8px 3px}}
+</style>
+<dialog id="proof" aria-label="Reliability experiment">
+<nav><div class="row"><img id="brandAudit" alt="Niural AI"><span>Building AI Agents When Every Cent Counts</span></div><button id="backRace">Back to race</button></nav>
+<div class="sheet"><div id="auditStep" class="small"></div><h2 id="promptAudit"></h2>
+<div id="stageAudit" aria-live="polite"></div>
+<footer class="spread"><button id="rewind">← Back</button><button class="plain" id="otherExamples">More examples</button><button id="go"></button></footer></div>
+</dialog>
+<script>
+(()=>{
+const box=$('#proof'),area=$('#stageAudit'),audit=data.audit,rows=audit.rows;
+const pct=x=>(Math.round(1000*x)/10).toFixed(1).replace(/\.0$/,'')+'%';
+const pick=(arm,how,size='E2B')=>rows.find(r=>r.id===size+'-'+arm+'-'+how);
+const raw=pick('together','model'),checked=pick('together','map');
+const muted=s=>'<p class="desc">'+s+'</p>';
+const row=(name,scores,labels)=>'<div class="part">'+name+'</div><div class="marks">'+scores.map((v,i)=>'<b class="'+(v==='ok'?'ok':v==='wait'?'neutral':'bad')+'">'+(v==='wait'?'?':v==='ok'?'✓':'×')+' '+esc(labels[i])+'</b>').join('')+'</div>';
+const pair=(a,b)=>'<div class="proofgrid"><div>'+a+'</div><div>'+b+'</div></div>';
+const imageBoard='<img src="'+$('figure img').src+'" alt="River 8 + 4, Hill 3 + 6 and Park 7 + 9 milliseconds">';
+const headline=['Would you spend four more calls?','Five calls. The same wrong route.','Can we fix it without another call?','What if the closure list is wrong?','How many decisions did we fix?','One success or every attempt?','Which result is worth the cost?'];
+const next=['Reveal four more','Try a local check','Change the voice note','Score all 16 cases','Compare repeated runs','See the Pareto frontier','Back to race'];
+let step=0,k=3,size='E2B',axis='avg_calls';
+function board(i){
+ const error=i===3,c=audit.cases[+error],index=error?4:0;
+ const votes=c.picks.map(p=>p[1]);
+ const mark=raw.dots[index].map((d,j)=>!i&&j>0?'wait':d);
+ let text='<div class="small">Recorded voice update</div><div class="slip">“'+esc(c.text)+'”</div><audio controls src="'+c.audio+'"></audio>';
+ text+=row('Gemma 4 E2B · '+(i?'Five attempts':'First attempt'),mark,mark.map((d,j)=>d==='wait'?'':votes[j]));
+ if(i>=2)text+=row('Python · Same responses, reviewed map',checked.dots[index],c.checked);
+ text+='<p>'+['Gemma reported every route open. Which path should win?','Hill takes 3 + 6 = 9 ms. River takes 12 ms. Another try repeated the error.','Keep the reported closures. Use the reviewed map to add both delays and choose the smallest open total.','Gemma marked Hill and Park closed every time. Python chose River using that wrong list. Only Park was open.'][i]+'</p>';
+ area.innerHTML=pair(imageBoard+muted('Original map · One image and one voice update per request. Each mark scores the closed routes and the winner together.'),text);
+}
+function summary(){
+ const bar=(label,r)=>'<div class="metric">'+label+'<b class="rightedge">'+r.hits+' / 80</b></div><div class="track"><div class="'+(r===checked?'ok':'')+'" style="width:'+pct(r.pass1)+'"></div></div>';
+ area.innerHTML=pair('<p>Two boards × eight new updates × five attempts.</p>'+bar('Gemma picks',raw)+bar('Python picks from the reviewed map',checked)+muted('Each policy used the same 80 saved E2B requests. Every response needed valid arguments, all and only the closed routes, and the right winner.'),
+ '<div class="stats"><div><strong>+'+(checked.hits-raw.hits)+'</strong><span>correct decisions</span></div><div><strong>0</strong><span>extra model calls</span></div></div><p>Calls per correct decision fell from <b>'+raw.calls_per_hit.toFixed(2)+'</b> to <b>'+checked.calls_per_hit.toFixed(2)+'</b>.</p><p>'+checked.errors.invalid+' invalid calls and '+checked.errors.closure+' wrong closure reports remained.</p>'+muted('Reviewing the map takes work. These counts measure inference requests on this exercise. They exclude setup and map review.'));
+}
+function repeats(){
+ const r=pick('transcribe','model'),sample=r.dots[2];
+ const odds=r.curve[k-1],a=sample.filter(s=>s==='ok').length;
+ const comb=(n,k)=>k>n?0:k===0?1:n*comb(n-1,k-1)/k;
+ const den=comb(5,k),any=den-comb(5-a,k),all=comb(a,k);
+ area.innerHTML=pair('<p>Pick <b>'+k+'</b> attempts from these five.</p>'+row('One case · Transcript first · E2B',sample,sample.map(s=>s==='ok'?'Hit':'Miss'))+'<div class="numbers">'+[1,2,3,4,5].map(x=>'<button aria-label="k = '+x+'" aria-pressed="'+(x===k)+'" data-k="'+x+'">'+x+'</button>').join('')+'</div>'+muted('This case uses the first board and the update closing Hill. Compare all '+den+' possible groups of '+k+' from the same five runs.'),
+ '<div class="stats"><div><strong>'+pct(any/den)+'</strong><span>pass@'+k+' · Any correct</span></div><div><strong>'+pct(all/den)+'</strong><span>pass^'+k+' · All correct</span></div></div><p>A retry helps only if you can recognize a good result.</p>'+muted('Averaging each case equally across all 16 transcript-first cases gives '+pct(odds[0])+' for pass@'+k+' and '+pct(odds[1])+' for pass^'+k+'. These are descriptive results on recorded runs.'));
+ area.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;repeats();area.querySelector('[data-k="'+k+'"]').focus()});
+}
+function frontier(){
+ const both=size==='Both',group=rows.filter(r=>both?r.method==='map':r.size===size),cost=r=>r[axis],time=axis==='mean_ms';
+ const pareto=group.filter(r=>!group.some(v=>cost(v)<=cost(r)&&v.pass1>=r.pass1&&(cost(v)<cost(r)||v.pass1>r.pass1)));
+ const lo=Math.min(...group.map(cost)),hi=Math.max(...group.map(cost));
+ const x=r=>68+295*(cost(r)-lo)/(hi-lo||1),y=r=>260-232*r.pass1;
+ const keys={together:'Together',transcribe:'Transcript first',previous:'Earlier order'};
+ const label=r=>(both?r.size+' · ':'')+keys[r.arm]+(!both&&r.method==='map'?' + map':'');
+ const note=muted('Green marks the Pareto frontier. Could you improve accuracy or reduce cost without making the other measure worse? '+(both?'All six designs use the reviewed map.':'Map rows use human-reviewed delays.'));
+ const value=v=>time?Math.round(v)+' ms':v+' call'+(v===1?'':'s');
+ const svg='<svg class="graph" viewBox="0 0 420 310" role="img" aria-label="Recorded accuracy against '+(time?'mean time':'requests')+' per update"><g font-size="15" fill="#625f7b">'+[0,25,50,75,100].map(p=>'<path stroke="#ddd9ee" d="M51 '+(260-2.32*p)+'h334"/><text x="45" text-anchor="end" y="'+(265-2.32*p)+'">'+p+'%</text>').join('')+
+ '<text x="50" y="15">pass@1</text><text x="68" y="290" text-anchor="middle">'+value(lo)+'</text><text x="362" y="290" text-anchor="middle">'+value(hi)+'</text></g><polyline fill="none" stroke="#15786c" stroke-width="2" points="'+pareto.slice().sort((a,b)=>cost(a)-cost(b)).map(r=>x(r)+','+y(r)).join(' ')+'"/>'+group.map((r,j)=>'<circle cx="'+x(r)+'" cy="'+y(r)+'" r="'+(pareto.includes(r)?9:6)+'" stroke="white" stroke-width="1.5" fill="'+(pareto.includes(r)?'#15786c':'#6551be')+'"><title>'+label(r)+', '+pct(r.pass1)+', '+value(cost(r))+'</title></circle>').join('')+'</svg>';
+ area.innerHTML='<div class="spread"><div>'+[...new Set(rows.map(r=>r.size)),'Both'].map(s=>'<button data-size="'+s+'" aria-pressed="'+(size===s)+'">'+s+'</button>').join(' ')+'</div><div><button id="switchCost">'+(time?'Compare calls':'Compare time')+'</button></div></div><div class="two"><div>'+svg+'</div><div class="tablewrap"><table><thead><tr><th>Design</th><th>'+(time?'Mean ms':'Calls')+'</th><th>pass@1</th><th>pass@3</th><th>pass^3</th></tr></thead><tbody>'+group.map(r=>'<tr '+(pareto.includes(r)?'class="ok"':'')+'><td>'+label(r)+'</td><td>'+ (time?Math.round(cost(r)):cost(r))+'</td><td>'+pct(r.pass1)+'</td><td>'+pct(r.any3)+'</td><td>'+pct(r.all3)+'</td></tr>').join('')+'</tbody></table>'+muted('Per update. Together sends image, text, audio. Earlier order sends image, audio, text. Transcript first adds a speech call.')+'</div></div>'+note;
+ area.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{size=b.dataset.size;if(size==='Both')axis='mean_ms';frontier()});
+ $('#switchCost').onclick=()=>{axis=time?'avg_calls':'mean_ms';frontier()};
+}
+function show(i){
+ if(i>6){box.close();return}
+ if(i<0)return;
+ area.querySelector('audio')?.pause();
+ step=i;$('#auditStep').textContent='Recorded experiment   /   '+(i+1)+' of 7   /   '+(i===6?'Pareto frontier':'Gemma 4 E2B');
+ $('#promptAudit').textContent=headline[i];$('#rewind').disabled=i===0;$('#go').textContent=next[i]+' →';
+ if(i<4)board(i);else if(i===4)summary();else if(i===5)repeats();else frontier();
+ box.scrollTop=0;
+}
+$('#brandAudit').src=$('nav img').src;
+function start(){audio.pause();show(0);box.showModal()}
+$('#optimize').onclick=start;
+$('#rewind').onclick=()=>show(step-1);$('#go').onclick=()=>show(step+1);
+box.onclose=()=>area.querySelector('audio')?.pause();
+$('#otherExamples').onclick=()=>{box.close();optimize(0);$('#cost').showModal()};
+$('#backRace').onclick=()=>box.close();
+box.onkeydown=e=>{if(e.target.tagName==='AUDIO')return;if(e.key==='ArrowRight')show(step+1);if(e.key==='ArrowLeft')show(step-1)};
+if(location.hash==='#proof')start();
+})();
+</script>

@@ -1,0 +1,3618 @@
+{
+  "first": {
+    "012-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2581,
+      "response": {
+        "id": "chatcmpl-T2G3VYLUJ4ZKXJK6IFRHZZU2Q3",
+        "object": "chat.completion",
+        "created": 1797544638,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_jwtduu3c",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":5,\"player\":\"A\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "012-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1082,
+      "response": {
+        "id": "chatcmpl-ZCV2DYZJE4KGOBGD2BG6ABCJCO",
+        "object": "chat.completion",
+        "created": 1797544639,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_vth9w01r",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":3,\"player\":\"B\",\"words\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "012-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 887,
+      "response": {
+        "id": "chatcmpl-JZFSOA2ZGL2VRN4ML3Z77BVGOY",
+        "object": "chat.completion",
+        "created": 1797544640,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_437jzvv9",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":5,\"player\":\"C\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "012-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 891,
+      "response": {
+        "id": "chatcmpl-2TY5CA7L2UCEDUYLHAMFBYU2A4",
+        "object": "chat.completion",
+        "created": 1797544641,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ci1o9yra",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":5,\"player\":\"A\",\"words\":\"make me the cat catch for fish dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "012-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 906,
+      "response": {
+        "id": "chatcmpl-H247MP4K7MM56QSSFGQTIYALW5",
+        "object": "chat.completion",
+        "created": 1797544641,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_k40u31ty",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":3,\"player\":\"B\",\"words\":\"cat fish dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 57,
+          "total_tokens": 670
+        }
+      }
+    },
+    "012-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1029,
+      "response": {
+        "id": "chatcmpl-QONI2MUO3LAPTPLKS5B3BX56AQ",
+        "object": "chat.completion",
+        "created": 1797544642,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_e50tyl98",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":4,\"player\":\"A\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "012-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 873,
+      "response": {
+        "id": "chatcmpl-7A6XNLEWKIGZSIUT2AFGHQ3PZX",
+        "object": "chat.completion",
+        "created": 1797544643,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_pl1et7fb",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":5,\"player\":\"C\",\"words\":\"play as the dog catch two cats avoid the fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "021-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1872,
+      "response": {
+        "id": "chatcmpl-3GN76WA5XQ3RYIF6MMSPJGJL7N",
+        "object": "chat.completion",
+        "created": 1797544681,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_xqir43lv",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":5,\"player\":\"A\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "021-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1925,
+      "response": {
+        "id": "chatcmpl-CFMKCBNGDH5XH6FKFLT5ARTJAX",
+        "object": "chat.completion",
+        "created": 1797544683,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_4buxp1yn",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":3,\"player\":\"C\",\"words\":\"I want to eat three cats, stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 642
+        }
+      }
+    },
+    "021-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2918,
+      "response": {
+        "id": "chatcmpl-LACNFB7VMYHE4ASH27OT6QIXKE",
+        "object": "chat.completion",
+        "created": 1797544686,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_6kwa92zj",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":5,\"player\":\"C\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "021-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2683,
+      "response": {
+        "id": "chatcmpl-O7PR4Z2O6PQVFNKLDGHYLGUPJT",
+        "object": "chat.completion",
+        "created": 1797544689,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_eyi4hb2t",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":5,\"player\":\"A\",\"words\":\"make me the cat catch for fish dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "021-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2764,
+      "response": {
+        "id": "chatcmpl-MBKXGJBHJGJPE23VQBSHBJTGPF",
+        "object": "chat.completion",
+        "created": 1797544691,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_f6xah7am",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":3,\"player\":\"C\",\"words\":\"cat dog fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 57,
+          "total_tokens": 670
+        }
+      }
+    },
+    "021-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2877,
+      "response": {
+        "id": "chatcmpl-5STFL757RFSGAO7VK7ZXUF5XBO",
+        "object": "chat.completion",
+        "created": 1797544694,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ztelqhl1",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":4,\"player\":\"A\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "021-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2711,
+      "response": {
+        "id": "chatcmpl-FGD72KMS6PTCIYSREFX2BCNK4T",
+        "object": "chat.completion",
+        "created": 1797544697,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_2fmoqef4",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":5,\"player\":\"B\",\"words\":\"cat dog fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 57,
+          "total_tokens": 604
+        }
+      }
+    },
+    "102-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1944,
+      "response": {
+        "id": "chatcmpl-LDCWJWPJM47XYA3KKYEXORMFYM",
+        "object": "chat.completion",
+        "created": 1797544668,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_u3l677fl",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":5,\"player\":\"B\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "102-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1810,
+      "response": {
+        "id": "chatcmpl-IEVF27FOXVNIMRUOSACJIEAR5Y",
+        "object": "chat.completion",
+        "created": 1797544669,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_qrog0xeb",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":3,\"player\":\"A\",\"words\":\"I want to eat three cats, stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 642
+        }
+      }
+    },
+    "102-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1922,
+      "response": {
+        "id": "chatcmpl-2O3BTZCHL6AAJGJJEERNT374ER",
+        "object": "chat.completion",
+        "created": 1797544671,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_owfut02y",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":5,\"player\":\"C\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "102-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1899,
+      "response": {
+        "id": "chatcmpl-ZU5I57HKSXA5LJKQKYOI5BRT44",
+        "object": "chat.completion",
+        "created": 1797544673,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_c2dxb9zv",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":5,\"player\":\"B\",\"words\":\"Make me the cat, catch for fish, dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 608
+        }
+      }
+    },
+    "102-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1927,
+      "response": {
+        "id": "chatcmpl-A3B6JEBWMF5ZYBK2F3NLP3DWG3",
+        "object": "chat.completion",
+        "created": 1797544675,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_bmk4vl5x",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":3,\"player\":\"A\",\"words\":\"fish cat dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 57,
+          "total_tokens": 670
+        }
+      }
+    },
+    "102-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 2067,
+      "response": {
+        "id": "chatcmpl-WRIVMMUNOTRJPTJI7RCQCIVQ6P",
+        "object": "chat.completion",
+        "created": 1797544677,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_bpphxuox",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":4,\"player\":\"B\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "102-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1863,
+      "response": {
+        "id": "chatcmpl-TD4OLYP55OX6LTP5CIQ4JHQUU6",
+        "object": "chat.completion",
+        "created": 1797544679,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ui01lh0i",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":5,\"player\":\"C\",\"words\":\"play as the dog catch two cats avoid the fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "120-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 962,
+      "response": {
+        "id": "chatcmpl-T5MK2X6JWUWLGNWC3WVVAD5WSG",
+        "object": "chat.completion",
+        "created": 1797544644,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_73hpuce2",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":5,\"player\":\"C\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "120-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 973,
+      "response": {
+        "id": "chatcmpl-UBR3KY5NDHDHHCPJDEW6QPHGXQ",
+        "object": "chat.completion",
+        "created": 1797544645,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_oxogh0ct",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":3,\"player\":\"A\",\"words\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "120-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 872,
+      "response": {
+        "id": "chatcmpl-VMDW5WIPVG3BSWTSQK3KFAUV4B",
+        "object": "chat.completion",
+        "created": 1797544646,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_gyqf6jfo",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":5,\"player\":\"B\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "120-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 875,
+      "response": {
+        "id": "chatcmpl-CIWW3AFFQSLP7QCL56VIC5L7RA",
+        "object": "chat.completion",
+        "created": 1797544647,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_tkbqs0i0",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":5,\"player\":\"C\",\"words\":\"Make me the cat, catch for fish, dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 608
+        }
+      }
+    },
+    "120-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 918,
+      "response": {
+        "id": "chatcmpl-PWGLRX6FTI3MTK3LMGFNSG44R6",
+        "object": "chat.completion",
+        "created": 1797544648,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_0d6b6ajq",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":3,\"player\":\"A\",\"words\":\"fish dog cat\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 57,
+          "total_tokens": 670
+        }
+      }
+    },
+    "120-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1048,
+      "response": {
+        "id": "chatcmpl-IC27YNJSDWJ4XWQWUBPH4ORRRL",
+        "object": "chat.completion",
+        "created": 1797544649,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_tnycm92n",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":4,\"player\":\"C\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "120-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 865,
+      "response": {
+        "id": "chatcmpl-DZAH2JC3H2CHT25XR3MSQRJ6WF",
+        "object": "chat.completion",
+        "created": 1797544650,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_j3zkw69q",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":5,\"player\":\"B\",\"words\":\"play as the dog catch two cats avoid the fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "201-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 999,
+      "response": {
+        "id": "chatcmpl-U5I43TQNJMSVS2BL6HRJH6YV4O",
+        "object": "chat.completion",
+        "created": 1797544651,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_vmqhysby",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":5,\"player\":\"B\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "201-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 907,
+      "response": {
+        "id": "chatcmpl-4FJCNMZSTHFJVZHCIBLRMI5HDL",
+        "object": "chat.completion",
+        "created": 1797544652,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_pzfhp4pa",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":3,\"player\":\"C\",\"words\":\"I want to eat three cats, stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 642
+        }
+      }
+    },
+    "201-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 850,
+      "response": {
+        "id": "chatcmpl-RM4XRUKLW6XVWD776JC2N6Z4JJ",
+        "object": "chat.completion",
+        "created": 1797544653,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_zgi2kro0",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":5,\"player\":\"A\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "201-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 848,
+      "response": {
+        "id": "chatcmpl-ILVQRV6NGR4FJBIXRYIAGNKOXV",
+        "object": "chat.completion",
+        "created": 1797544653,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ofrsf6si",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":5,\"player\":\"B\",\"words\":\"Make me the cat, catch for fish, dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 608
+        }
+      }
+    },
+    "201-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 928,
+      "response": {
+        "id": "chatcmpl-COKOSVSVXFLNQ747RQ7PAX5FI7",
+        "object": "chat.completion",
+        "created": 1797544654,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_0t7cf8h5",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"B\",\"catch\":\"A\",\"goal\":3,\"player\":\"C\",\"words\":\"three dogs and avoid the one that meows\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 63,
+          "total_tokens": 676
+        }
+      }
+    },
+    "201-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1060,
+      "response": {
+        "id": "chatcmpl-EEAEE5KMPZVYUQHHROA7KJSWS5",
+        "object": "chat.completion",
+        "created": 1797544655,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_1kr58sdr",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":4,\"player\":\"B\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "201-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 989,
+      "response": {
+        "id": "chatcmpl-RO27KPE54F63R4UYQNYROP7UK7",
+        "object": "chat.completion",
+        "created": 1797544656,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_8u29vw47",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":5,\"player\":\"A\",\"words\":\"play as the dog catch two cats avoid the fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "210-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 992,
+      "response": {
+        "id": "chatcmpl-HSC4OLPKTQ4AXAEEBWJX65YXSM",
+        "object": "chat.completion",
+        "created": 1797544657,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_orcza4h8",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":5,\"player\":\"C\",\"words\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "210-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 896,
+      "response": {
+        "id": "chatcmpl-LP4ZE6UVW36S7IJJZBVGYAIUPA",
+        "object": "chat.completion",
+        "created": 1797544658,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_2kwmd5ut",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":3,\"player\":\"B\",\"words\":\"I want to eat three cats, stay away from the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 642
+        }
+      }
+    },
+    "210-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 879,
+      "response": {
+        "id": "chatcmpl-HQGL35TSU3NGZDJAH3GDCZZQXK",
+        "object": "chat.completion",
+        "created": 1797544659,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_kpptz77g",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"C\",\"catch\":\"B\",\"goal\":5,\"player\":\"A\",\"words\":\"I bark give me five fish to catch and keep those cats away\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 67,
+          "total_tokens": 631
+        }
+      }
+    },
+    "210-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 912,
+      "response": {
+        "id": "chatcmpl-VAYEXHZVT2XIJCC5TSBUS6OLUO",
+        "object": "chat.completion",
+        "created": 1797544660,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_1jl7277z",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"A\",\"catch\":\"B\",\"goal\":5,\"player\":\"C\",\"words\":\"Make me the cat, catch for fish, dodge the dog\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 66,
+          "total_tokens": 608
+        }
+      }
+    },
+    "210-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1807,
+      "response": {
+        "id": "chatcmpl-TK46NT5QHYAFY6YTGTZOCUG6L2",
+        "object": "chat.completion",
+        "created": 1797544662,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_wjs01cw4",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"C\",\"catch\":\"A\",\"goal\":3,\"player\":\"B\",\"words\":\"three dogs and avoid the one that meows\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 63,
+          "total_tokens": 676
+        }
+      }
+    },
+    "210-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1977,
+      "response": {
+        "id": "chatcmpl-ZJNSKJQKAUC7OGCKA4VC6IYSUW",
+        "object": "chat.completion",
+        "created": 1797544664,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_mpjvqwta",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"A\",\"catch\":\"C\",\"goal\":4,\"player\":\"C\",\"words\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "210-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\nwords: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ncatch: letter of the object they want to collect.\navoid: letter of the danger. Use each letter once.\ngoal: number of points requested, default 5.",
+      "ms": 1754,
+      "response": {
+        "id": "chatcmpl-6ALDCZKUXODSLQVEWK2QFKAGJW",
+        "object": "chat.completion",
+        "created": 1797544666,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_5fx6ss10",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"avoid\":\"B\",\"catch\":\"C\",\"goal\":5,\"player\":\"A\",\"words\":\"play as the dog catch two cats avoid the fish\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    }
+  },
+  "stage": {
+    "012-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1029,
+      "response": {
+        "id": "chatcmpl-NBUWRMWAYPECPIAT23IUIMTAS4",
+        "object": "chat.completion",
+        "created": 1797544661,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_3nlal9zb",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"I'm the one that meows, catch four fish and dodge anything that barks\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 72,
+          "total_tokens": 654
+        }
+      }
+    },
+    "012-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1814,
+      "response": {
+        "id": "chatcmpl-FSA5IWJRX65QLOSNRCB4MS2WDC",
+        "object": "chat.completion",
+        "created": 1797544663,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_hm4d7m5c",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"let's switch i'm the fish i want to eat three cats stay away from the dog\",\"player\":\"B\",\"target\":\"A\",\"threat\":\"C\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "012-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1913,
+      "response": {
+        "id": "chatcmpl-43VPAQOSX4MBAMAATF6ZS4CNQA",
+        "object": "chat.completion",
+        "created": 1797544665,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_1r58cwx2",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"B\",\"target\":\"B\",\"threat\":\"A\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "012-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1718,
+      "response": {
+        "id": "chatcmpl-4TOTVRFI6X7VY6IUXG7UXIS7PE",
+        "object": "chat.completion",
+        "created": 1797544667,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_a7okao6e",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "012-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2035,
+      "response": {
+        "id": "chatcmpl-IUKVRB3OWPJ7A6NDJXHT2GAUZL",
+        "object": "chat.completion",
+        "created": 1797544669,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_n46fs8go",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "012-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1874,
+      "response": {
+        "id": "chatcmpl-OG4X2LCMZ4C237UO3VGD6DXSLC",
+        "object": "chat.completion",
+        "created": 1797544670,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_wcixunhf",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "012-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "91fdd704ff30329e7234fecbdc1bcfa09b142974a23cb16ab5d14338f55cda08",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1838,
+      "response": {
+        "id": "chatcmpl-O5MCZ6O2B2KR6YTIAXMR6QI5LV",
+        "object": "chat.completion",
+        "created": 1797544672,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_jn70m1gd",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"fish\",\"C\":\"dog\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "021-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1872,
+      "response": {
+        "id": "chatcmpl-UOBI4DDKIDOBRBLUSKRUVJ3OHY",
+        "object": "chat.completion",
+        "created": 1797544731,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_gti6yyx5",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"I'm the one that meows, catch four fish and dodge anything that barks\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 72,
+          "total_tokens": 654
+        }
+      }
+    },
+    "021-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1754,
+      "response": {
+        "id": "chatcmpl-6ONOOM56BFZ3VWX4JWCT6WIFDG",
+        "object": "chat.completion",
+        "created": 1797544732,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_092iid38",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"let's switch i'm the fish i want to eat three cats stay away from the dog\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "021-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1654,
+      "response": {
+        "id": "chatcmpl-ZQUWGLZWF4UFCL35PJWGLUPN6L",
+        "object": "chat.completion",
+        "created": 1797544734,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_bnqmt053",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"C\",\"target\":\"C\",\"threat\":\"A\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "021-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1821,
+      "response": {
+        "id": "chatcmpl-IN7BEOFBDTDBITYVC5Q65V435Z",
+        "object": "chat.completion",
+        "created": 1797544736,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_6q114d8m",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "021-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1995,
+      "response": {
+        "id": "chatcmpl-GYMVJ42N7YGIRD35EEYSV7AZWZ",
+        "object": "chat.completion",
+        "created": 1797544738,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_504c0nko",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"C\",\"target\":\"B\",\"threat\":\"A\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "021-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1860,
+      "response": {
+        "id": "chatcmpl-UVGG6V325TQVPFOEU57R5AD6KN",
+        "object": "chat.completion",
+        "created": 1797544740,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_l61by3yu",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "021-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "b1f19ee53de702e8067cb612ea0dcc0f9c43f0df8c9f9fb03085a8abed330301",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1814,
+      "response": {
+        "id": "chatcmpl-JWSEB5MDN3B2FKDPKIX4YKGS62",
+        "object": "chat.completion",
+        "created": 1797544742,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_5z01f0sg",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"cat\",\"B\":\"dog\",\"C\":\"fish\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"B\",\"target\":\"A\",\"threat\":\"C\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "102-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1836,
+      "response": {
+        "id": "chatcmpl-3HK55WTHIJXQIK632PJMYBVBP3",
+        "object": "chat.completion",
+        "created": 1797544718,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_rnly4c6h",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"catch four fish and dodge anything that barks\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"C\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 63,
+          "total_tokens": 645
+        }
+      }
+    },
+    "102-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1705,
+      "response": {
+        "id": "chatcmpl-NSVJMEVT7GWJW4K27NL4OW3P2H",
+        "object": "chat.completion",
+        "created": 1797544720,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_0u9csq9b",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "102-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1681,
+      "response": {
+        "id": "chatcmpl-ZPQW2AOITBR3V4KVVRTGH277LO",
+        "object": "chat.completion",
+        "created": 1797544721,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_lr2founw",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "102-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1802,
+      "response": {
+        "id": "chatcmpl-Z2EH72GOKQMJ5CY6I5FIPIZ6IN",
+        "object": "chat.completion",
+        "created": 1797544723,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_94m10e2l",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"B\",\"target\":\"A\",\"threat\":\"C\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "102-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1881,
+      "response": {
+        "id": "chatcmpl-VZZNYD7H7FMKVT6GVAZ5HLTP5T",
+        "object": "chat.completion",
+        "created": 1797544725,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_kwzodd0y",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "102-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1824,
+      "response": {
+        "id": "chatcmpl-DZDCQK46NJROWZDDVIDQDIP2CE",
+        "object": "chat.completion",
+        "created": 1797544727,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_cvbd2k5m",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\",\"player\":\"B\",\"target\":\"A\",\"threat\":\"C\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "102-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "bfbc67a3b83e2afc316580a1e7e069754e32d625c53a188019d0cfc5cc10f4a3",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1780,
+      "response": {
+        "id": "chatcmpl-LF45D3GT4Q4PTSV6XYYXNIKSCA",
+        "object": "chat.completion",
+        "created": 1797544729,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_hl70mfi7",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"cat\",\"C\":\"dog\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "120-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1792,
+      "response": {
+        "id": "chatcmpl-PSNVRWLQZ7B22R5O4VDPMHALTB",
+        "object": "chat.completion",
+        "created": 1797544674,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_hjq5zxy1",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"catch four fish and dodge anything that barks\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 63,
+          "total_tokens": 645
+        }
+      }
+    },
+    "120-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2099,
+      "response": {
+        "id": "chatcmpl-ZPZQ73CGICP67V6MNUVUEJ2IBK",
+        "object": "chat.completion",
+        "created": 1797544676,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_r7dk9qlw",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "120-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2074,
+      "response": {
+        "id": "chatcmpl-T2MTHYTD5SOORASYKVCWHFARE4",
+        "object": "chat.completion",
+        "created": 1797544678,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_acrbm7e0",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "120-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1808,
+      "response": {
+        "id": "chatcmpl-UIBA2MKD6ECTOMOMB2HXLAEBDM",
+        "object": "chat.completion",
+        "created": 1797544680,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_jug990pj",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "120-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1915,
+      "response": {
+        "id": "chatcmpl-UBBHZUXNW7MFSSFGV2ZNTXUAAR",
+        "object": "chat.completion",
+        "created": 1797544682,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_zob80i0m",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "120-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1982,
+      "response": {
+        "id": "chatcmpl-TUMI3H7CH43KYTKRLRITMOYNT6",
+        "object": "chat.completion",
+        "created": 1797544684,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_vsyiym8t",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks. I need four points.\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 80,
+          "total_tokens": 692
+        }
+      }
+    },
+    "120-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "95c80ea532f8542a4f77c09239f5d6c6cbcd4ad3e68ca342fb15639c14222697",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2758,
+      "response": {
+        "id": "chatcmpl-KTPVPII3SZ72BKJZ565OKBUYAF",
+        "object": "chat.completion",
+        "created": 1797544687,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_f5h42moo",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"fish\",\"B\":\"dog\",\"C\":\"cat\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "201-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2806,
+      "response": {
+        "id": "chatcmpl-E6T7MS5K4I756GQB64XUEHGLNT",
+        "object": "chat.completion",
+        "created": 1797544690,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_j18oyx5n",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"I'm the one that meows, catch four fish and dodge anything that barks\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 72,
+          "total_tokens": 654
+        }
+      }
+    },
+    "201-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2655,
+      "response": {
+        "id": "chatcmpl-ZPQHWAFHYGYXVINZP4Q72B6TLI",
+        "object": "chat.completion",
+        "created": 1797544692,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ri38jw6g",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\",\"player\":\"C\",\"target\":\"B\",\"threat\":\"A\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "201-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2844,
+      "response": {
+        "id": "chatcmpl-26ZWDUZZWZ4OHQW7HQB5M5JIBP",
+        "object": "chat.completion",
+        "created": 1797544695,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_ztqaa9b6",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"A\",\"target\":\"C\",\"threat\":\"B\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "201-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2740,
+      "response": {
+        "id": "chatcmpl-RQBBQWQPX2YF2IWJUVG3XMQSLB",
+        "object": "chat.completion",
+        "created": 1797544698,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_jbbef0ao",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "201-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1993,
+      "response": {
+        "id": "chatcmpl-BVN2SAQHKSQSS77YPV732VW6CF",
+        "object": "chat.completion",
+        "created": 1797544700,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_uslbhjbw",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"C\",\"target\":\"A\",\"threat\":\"B\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "201-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1866,
+      "response": {
+        "id": "chatcmpl-UDVWIKSHN7ZOXUXE4C3MS6D67C",
+        "object": "chat.completion",
+        "created": 1797544702,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_4tybdg5i",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "201-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "1ef9a8ab8f089c3a8ab10d07aed81b3e91a42773a32c4656eed6eda6357c896d",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1806,
+      "response": {
+        "id": "chatcmpl-YQHPEAZLO6DI5U5PJEAG74PD5T",
+        "object": "chat.completion",
+        "created": 1797544703,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_wmo9nm7s",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"cat\",\"C\":\"fish\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    },
+    "210-0": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "4f0685167104a39d313ca5e665338e819b7071ca132ee0a73a764dc9626525fe",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1883,
+      "response": {
+        "id": "chatcmpl-LBUPFF5DBRXAO5XPDJJNFU7VGL",
+        "object": "chat.completion",
+        "created": 1797544705,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_jc5xdj7g",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"I'm the one that meows. Catch four fish and dodge anything that barks.\",\"player\":\"C\",\"target\":\"B\",\"threat\":\"A\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 73,
+          "total_tokens": 655
+        }
+      }
+    },
+    "210-1": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "25cb8a8dd2900e66d1b985420593e37eee6a55fd5ef41e94122ba83af4c6e433",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1772,
+      "response": {
+        "id": "chatcmpl-IDM7X6BYW2LPEGCOTOQGWQB2GN",
+        "object": "chat.completion",
+        "created": 1797544707,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_yatmqi0k",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"Let's switch I'm the fish I want to eat three cats stay away from the dog\",\"player\":\"B\",\"target\":\"C\",\"threat\":\"A\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 576,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 74,
+          "total_tokens": 650
+        }
+      }
+    },
+    "210-2": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "d079c8c17d2c7ff50e38bd957b236fe44002e8122a31c290bf7b53066ccaec4a",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1750,
+      "response": {
+        "id": "chatcmpl-TYBD3H6OGCWRCMN7UWVX6M3BVI",
+        "object": "chat.completion",
+        "created": 1797544709,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_nal56vb6",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"I bark, give me five fish to catch and keep those cats away\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":5}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 68,
+          "total_tokens": 632
+        }
+      }
+    },
+    "210-3": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "b54a0b4b11a2d199d15100f33deae39096792c31f6c5bab27434a2873a4fb4ac",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1836,
+      "response": {
+        "id": "chatcmpl-Z66SWEFJ5LDT6AN4TSY2C2YSY5",
+        "object": "chat.completion",
+        "created": 1797544711,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_fkddyqgg",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"make me the cat catch for fish dodge the dog\",\"player\":\"C\",\"target\":\"B\",\"threat\":\"A\",\"win\":1}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 606
+        }
+      }
+    },
+    "210-4": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "f491c7c9d2025a1235a5259ca439f24a920252afe1b6b1002e09eb789e8aa654",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 2014,
+      "response": {
+        "id": "chatcmpl-F2S7RI6Y4UX3OCFQXGRRCAHWK7",
+        "object": "chat.completion",
+        "created": 1797544713,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_0qh595um",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"I want to play as the one that swims let me catch three dogs and avoid the one that meows\",\"player\":\"B\",\"target\":\"A\",\"threat\":\"C\",\"win\":3}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 613,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 75,
+          "total_tokens": 688
+        }
+      }
+    },
+    "210-5": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "cd58c2ddc0c82b7ba5075f08ad3a44bd3355bdaa9fe99139d2372aa8d6683945",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1851,
+      "response": {
+        "id": "chatcmpl-FTJLAOV2DXMW5GKACH6TNFRT44",
+        "object": "chat.completion",
+        "created": 1797544715,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_grxldllb",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"I'm the one with whiskers, catch my dinner and stay away from the one that barks, I need four points\",\"player\":\"C\",\"target\":\"B\",\"threat\":\"A\",\"win\":4}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 612,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 79,
+          "total_tokens": 691
+        }
+      }
+    },
+    "210-6": {
+      "model": "gemma4:e2b-it-q4_K_M",
+      "audio_hash": "12e8f61f2194445ad32001bb848d8830bf45559a56a4348a18c62e10478b0a9d",
+      "image_hash": "bfafffca0d759399c20b9bc81793bcdcc39361b12622b5800dc29adcb753c808",
+      "prompt": "Listen to the English voice and look at the three sketches. Call start_game once.\n heard: transcribe exactly what was said.\nA, B, C: name the objects drawn above each letter, left to right.\nplayer: letter of the object the speaker wants to be.\ntarget: letter of the object they want to collect.\nthreat: letter of the danger. Use each letter once.\nwin: how many targets to collect as an integer.",
+      "ms": 1674,
+      "response": {
+        "id": "chatcmpl-GNBNREUAIK4WP7QTBYHD5HPUTG",
+        "object": "chat.completion",
+        "created": 1797544716,
+        "model": "gemma4:e2b-it-q4_K_M",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_wjf2rvle",
+                  "index": 0,
+                  "type": "function",
+                  "function": {
+                    "name": "start_game",
+                    "arguments": "{\"A\":\"dog\",\"B\":\"fish\",\"C\":\"cat\",\"heard\":\"play as the dog catch two cats avoid the fish\",\"player\":\"A\",\"target\":\"B\",\"threat\":\"C\",\"win\":2}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 611
+        }
+      }
+    }
+  }
+}
